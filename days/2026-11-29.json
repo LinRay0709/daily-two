@@ -1,0 +1,66 @@
+{
+ "date": "2026-11-29",
+ "topic": "醫療與生技新創",
+ "title": "Capricor's cell therapy is back to the drawing board",
+ "hook": "你看見一位科學家站在畫架前，剛畫好的圖紙被蓋上一個大大的紅色退件章。",
+ "bridge": "接著畫面一轉：一架小飛機在跑道上加速，機身上印著公司剩下的現金，而跑道的盡頭不遠了。",
+ "src": {
+  "name": "BioPharm International",
+  "url": "https://www.biopharminternational.com/view/fda-rejects-capricor-s-deramiocel-cell-therapy-for-duchenne-a-second-time-citing-hope-3-data-integrity-violations"
+ },
+ "p": [
+  "The FDA has rejected Capricor Therapeutics' cell therapy deramiocel for Duchenne muscular dystrophy a second time, according to BioPharm International. Capricor announced the decision on November 20, two days before the agency's target date. The FDA said data integrity problems in the 106-patient HOPE-3 trial could not be fixed after the fact. For many biotechs, a letter like that means {0}. Capricor disputes the decision and says both of its trials met their primary endpoints.",
+  "Capricor said it will share next steps after reviewing the letter. It reported about $198.5 million in cash and securities at the end of September, which it said should fund operations for at least 12 months. That cash is the company's {1} while it decides what to do next."
+ ],
+ "inText": [
+  "going back to the drawing board",
+  "runway"
+ ],
+ "words": [
+  {
+   "term": "back to the drawing board",
+   "ipa": "/bæk tu ðə ˈdrɔɪŋ bɔrd/",
+   "pos": "idiom · informal · business",
+   "zh": "回到起點，從頭重新設計",
+   "def": "to start planning or designing something again after an attempt has failed",
+   "mn": "Capricor 的科學家把寫著 HOPE-3 的圖紙架在畫架上，FDA 啪地蓋下退件章，他只好把圖紙揉掉，重新站回畫板前。回到畫板前重畫，就是從頭再來。",
+   "ex": "The first prototype overheated, so the engineers went back to the drawing board.",
+   "exZh": "第一版原型過熱，工程師只好從頭重新設計。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"畫架上的 HOPE-3 圖紙被蓋上退件章，科學家把它揉掉準備重畫\"><line x1=\"10\" y1=\"170\" x2=\"310\" y2=\"170\" stroke=\"var(--mute)\" stroke-width=\"2\"/><line x1=\"110\" y1=\"170\" x2=\"130\" y2=\"60\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"170\" x2=\"190\" y2=\"60\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"105\" y=\"40\" width=\"110\" height=\"80\" rx=\"3\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1129-paper\"><rect x=\"125\" y=\"52\" width=\"70\" height=\"56\" rx=\"2\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"134\" y=\"76\" class=\"svgl\">HOPE-3</text><text x=\"140\" y=\"98\" class=\"hand\">REJECTED</text></g><g class=\"d1129-stamp\"><rect x=\"226\" y=\"30\" width=\"30\" height=\"22\" rx=\"3\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"241\" y1=\"52\" x2=\"241\" y2=\"70\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><circle cx=\"60\" cy=\"150\" r=\"12\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"162\" x2=\"60\" y2=\"170\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"20\" y=\"28\" class=\"hand\">back to the drawing board</text></svg>"
+  },
+  {
+   "term": "runway",
+   "ipa": "/ˈrʌnˌweɪ/",
+   "pos": "noun · business",
+   "zh": "現金還能撐多久的時間",
+   "def": "the length of time a company can keep operating before its cash runs out",
+   "mn": "一架機身印著 1.985 億美元的小飛機在跑道上滑行，跑道盡頭就是現金用完的那一刻。跑道有多長，公司就還能撐多久。",
+   "ex": "After the layoffs, the startup has two years of runway left.",
+   "exZh": "裁員之後，這家新創還有兩年的資金可以撐。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"小飛機在跑道上滑行，機身標著 1.985 億美元現金，跑道盡頭是懸崖\"><line x1=\"10\" y1=\"150\" x2=\"250\" y2=\"150\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"20\" y1=\"165\" x2=\"240\" y2=\"165\" stroke=\"var(--line)\" stroke-width=\"2\" stroke-dasharray=\"14 10\"/><path d=\"M250 150 L310 150 L310 185 L270 185 Z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1129-plane\"><rect x=\"30\" y=\"112\" width=\"70\" height=\"26\" rx=\"12\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M55 112 L72 90 L82 90 L78 112 Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"48\" cy=\"142\" r=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"84\" cy=\"142\" r=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"40\" y=\"130\" class=\"svgl\">$198.5M</text></g><text x=\"20\" y=\"28\" class=\"hand\">runway: 12+ months</text></svg>"
+  }
+ ],
+ "css": ".d1129-paper,.d1129-stamp,.d1129-plane{transform-box:fill-box}\n.d1129-paper{transform-origin:50% 50%;animation:d1129-a 3.4s ease-in-out infinite}\n.d1129-stamp{transform-origin:50% 100%;animation:d1129-b 3.4s ease-in-out infinite}\n.d1129-plane{animation:d1129-c 3.6s ease-in-out infinite}\n@keyframes d1129-a{0%,40%{transform:scale(1) rotate(0)}70%,100%{transform:scale(.5) rotate(25deg);opacity:.4}}\n@keyframes d1129-b{0%,100%{transform:translateY(-12px)}30%{transform:translateY(24px)}45%{transform:translateY(20px)}}\n@keyframes d1129-c{0%{transform:translateX(0)}100%{transform:translateX(130px)}}\n@media (prefers-reduced-motion:reduce){.d1129-paper{transform:rotate(25deg) scale(.6)}.d1129-stamp{transform:translateY(20px)}.d1129-plane{transform:translateX(60px)}}",
+ "quiz": [
+  {
+   "q": "Their first design flopped, so the team had to ___.",
+   "opts": [
+    "bite the bullet",
+    "go back to the drawing board",
+    "clear the air"
+   ],
+   "a": 1,
+   "why": "go back to the drawing board 是失敗後從頭重來。bite the bullet 是硬著頭皮承受，clear the air 是把話說開化解緊張。"
+  },
+  {
+   "q": "The startup has only four months of ___ left, so it must raise money soon.",
+   "opts": [
+    "runway",
+    "tailwind",
+    "payload"
+   ],
+   "a": 0,
+   "why": "runway 指現金還能撐多久。tailwind 是順風、有利的外力，payload 是載荷或有效載重。"
+  }
+ ]
+}
