@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-01",
+ "topic": "醫療與生技新創",
+ "title": "AI chart review stops billing errors falling through the cracks",
+ "hook": "你看見一疊十份病歷堆在桌上，人工只抽查其中一份，其餘的正悄悄滑向桌板的縫隙。",
+ "bridge": "接著畫面一轉：入口處的分流護理師一張張看病歷，簡單的蓋章放行，棘手的才舉手送去給醫師。",
+ "src": {
+  "name": "Insight Partners",
+  "url": "https://www.insightpartners.com/?p=29195"
+ },
+ "p": [
+  "Charta Health, a startup that uses AI to review medical charts, announced a $55 million Series B on November 10, led by Insight Partners. Insight wrote that a typical manual review covers only about 10% of charts, so billing errors can {0}. Charta says its software reads each chart in the electronic health record and checks it against coding guidelines and payer rules before a claim is submitted.",
+  "Insight says the software fixes simple problems on its own and {1} the harder ones, sending them to a clinician in the record. Insight also reported that a two-person coding team can do work that once took 14 people, a result it said was not independently verified. Charta's chief executive, Justin Liu, said payers and providers should agree on the chart before a claim goes out."
+ ],
+ "inText": [
+  "slip through the cracks",
+  "triages"
+ ],
+ "words": [
+  {
+   "term": "fall through the cracks",
+   "ipa": "/fɔːl θruː ðə kræks/",
+   "pos": "idiom · informal",
+   "zh": "被忽略、被遺漏",
+   "def": "to be missed or forgotten by a system that should have dealt with it",
+   "mn": "一疊十份病歷放在桌上，人工只抽查其中一份，其他九份從桌板的縫隙悄悄掉下去，沒人看見。掉進縫裡沒被發現，就是被漏掉。",
+   "ex": "Several student applications fell through the cracks during the office move.",
+   "exZh": "辦公室搬遷期間，好幾份學生申請書被遺漏了。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一疊病歷只抽查其中一份，其他的從桌板縫隙悄悄掉下去\"><rect x=\"20\" y=\"120\" width=\"130\" height=\"14\" rx=\"3\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"170\" y=\"120\" width=\"130\" height=\"14\" rx=\"3\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"127\" x2=\"170\" y2=\"127\" stroke=\"var(--line)\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><rect x=\"40\" y=\"60\" width=\"44\" height=\"56\" rx=\"3\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"48\" y=\"40\" width=\"44\" height=\"56\" rx=\"3\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"96\" y=\"70\" width=\"44\" height=\"46\" rx=\"3\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"118\" cy=\"46\" r=\"14\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"128\" y1=\"56\" x2=\"138\" y2=\"68\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1201-fall\"><rect x=\"152\" y=\"96\" width=\"16\" height=\"22\" rx=\"2\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"20\" y=\"28\" class=\"hand\">10% checked</text><text x=\"176\" y=\"172\" class=\"hand\">lost!</text><text x=\"30\" y=\"160\" class=\"svgl\">fall through the cracks</text></svg>"
+  },
+  {
+   "term": "triage",
+   "ipa": "/ˈtriːɑːʒ/",
+   "pos": "verb / noun · medical · business",
+   "zh": "分流、依輕重緩急處理",
+   "def": "to sort problems by how urgent they are and deal with the most serious first",
+   "mn": "想像急診入口的分流護理師看著 Charta 的病歷：簡單的自動蓋章放行，棘手的才送去給醫師。依輕重分道處理，就是 triage。",
+   "ex": "The support team triages incoming bug reports every morning.",
+   "exZh": "客服團隊每天早上都會對新進的錯誤回報做輕重緩急分類。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"分流護理師把簡單的病歷自動放行，棘手的送給醫師\"><line x1=\"20\" y1=\"90\" x2=\"130\" y2=\"90\" stroke=\"var(--mute)\" stroke-width=\"2\"/><path d=\"M130 90 L190 50 L290 50 M130 90 L190 140 L290 140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"90\" r=\"11\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"140\" y=\"94\" class=\"svgl\">AI</text><g class=\"d1201-a\"><rect x=\"20\" y=\"70\" width=\"22\" height=\"28\" rx=\"2\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1201-b\"><rect x=\"20\" y=\"70\" width=\"22\" height=\"28\" rx=\"2\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><rect x=\"230\" y=\"26\" width=\"70\" height=\"24\" rx=\"4\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"238\" y=\"43\" class=\"svgl\">auto OK</text><rect x=\"230\" y=\"144\" width=\"70\" height=\"24\" rx=\"4\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"246\" y=\"161\" class=\"svgl\">Doctor</text><text x=\"20\" y=\"28\" class=\"hand\">triage</text></svg>"
+  }
+ ],
+ "css": ".d1201-fall,.d1201-a,.d1201-b{transform-box:fill-box}\n.d1201-fall{animation:d1201-f 3.4s ease-in infinite}\n.d1201-a{animation:d1201-a 3.6s ease-in-out infinite}\n.d1201-b{animation:d1201-b 3.6s ease-in-out infinite}\n@keyframes d1201-f{0%,30%{transform:translateY(0);opacity:1}80%,100%{transform:translateY(60px);opacity:0}}\n@keyframes d1201-a{0%{transform:translate(0,0)}60%,100%{transform:translate(150px,-40px);opacity:1}}\n@keyframes d1201-b{0%,40%{transform:translate(0,0)}100%{transform:translate(150px,50px)}}\n@media (prefers-reduced-motion:reduce){.d1201-fall{transform:translateY(30px);opacity:.6}.d1201-a{transform:translate(150px,-40px)}.d1201-b{transform:translate(150px,50px)}}",
+ "quiz": [
+  {
+   "q": "With only two people checking thousands of forms, some errors will ___.",
+   "opts": [
+    "fall through the cracks",
+    "break the ice",
+    "hit the ground running"
+   ],
+   "a": 0,
+   "why": "fall through the cracks 是被系統漏掉。break the ice 是打破僵局，hit the ground running 是一開始就全速上手。"
+  },
+  {
+   "q": "In the emergency room, nurses ___ patients so the most serious cases are seen first.",
+   "opts": [
+    "cannibalize",
+    "triage",
+    "outsource"
+   ],
+   "a": 1,
+   "why": "triage 是依緊急程度分類處理。cannibalize 是自家產品搶自家生意，outsource 是外包。"
+  }
+ ]
+}
