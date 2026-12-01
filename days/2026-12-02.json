@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-02",
+ "topic": "科技與 AI",
+ "title": "Nvidia puts its money where its mouth is on open AI models",
+ "hook": "你看見一個人站在台上，大聲喊著「我們支持開放模型」，口袋卻還沒掏出半毛錢。",
+ "bridge": "接著畫面一轉：一輛計程車停在門口，跳表每走一段就多一格，乘客每用一次都得付錢。",
+ "src": {
+  "name": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+ },
+ "p": [
+  "Nvidia announced a new family of open-weight AI models on Tuesday, led by Nemotron 4, a model for coding and agents. Open models are free to download and customize, while closed models from OpenAI and Anthropic keep their weights private. Nvidia now seems ready to {0}: it reported more than $100 billion in commitments for data center and cloud capacity over the next five years, increasingly to train open models.",
+  "The family comes in three sizes. Super, built for agents, launches first in early 2027, and Lightning is the cheapest, for routine high-volume work. Closed frontier models are {1}, so customers pay as they use them. Kari Briski, an Nvidia vice president, said open models are a long-term commitment for the company."
+ ],
+ "inText": [
+  "put its money where its mouth is",
+  "metered"
+ ],
+ "words": [
+  {
+   "term": "put your money where your mouth is",
+   "ipa": "/pʊt jɔːr ˈmʌni wɛr jɔːr maʊθ ɪz/",
+   "pos": "idiom · informal",
+   "zh": "說到做到、拿出實際行動",
+   "def": "to back up your words with real action or real spending",
+   "mn": "黃仁勳在台上大喊「開放模型萬歲」，嘴巴一張一合；這回他把一千億美元的硬幣一枚枚從嘴邊移到撲滿裡。錢從嘴巴搬到實處，就是說到做到。",
+   "ex": "If the mayor really cares about cycling, she should put her money where her mouth is and fund new bike lanes.",
+   "exZh": "如果市長真的在乎自行車，就該說到做到，撥款興建新的自行車道。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"嘴巴喊著開放模型，手卻把一枚枚硬幣投進一千億美元的撲滿\"><rect x=\"20\" y=\"40\" width=\"110\" height=\"44\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M60 84 L52 104 L80 84\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"34\" y=\"67\" class=\"svgl\">Open models!</text><text x=\"24\" y=\"132\" class=\"hand\">only words?</text><rect x=\"190\" y=\"100\" width=\"100\" height=\"70\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"100\" x2=\"270\" y2=\"100\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"204\" y=\"144\" class=\"svgl\">$100B+</text><g class=\"d1202-coin\"><circle cx=\"240\" cy=\"50\" r=\"13\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"235\" y=\"55\" class=\"svgl\">$</text></g><path d=\"M150 70 Q200 30 228 44\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/></svg>"
+  },
+  {
+   "term": "metered",
+   "ipa": "/ˈmiːtərd/",
+   "pos": "adjective · business · tech",
+   "zh": "按用量計費的",
+   "def": "charged for according to how much you use, like a taxi meter",
+   "mn": "想像 OpenAI 的封閉模型是一輛計程車，每問一個問題，跳表就多一格，下車一定要付錢。有跳表、用多少付多少，就是 metered。",
+   "ex": "Our hotel Wi-Fi is metered, so every extra gigabyte costs money.",
+   "exZh": "我們飯店的 Wi-Fi 是按流量計費，每多用一 GB 就要多付錢。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"封閉模型像計程車跳表，每用一次就累積費用；開放模型自己的機器免費跑\"><rect x=\"20\" y=\"40\" width=\"120\" height=\"100\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"34\" y=\"62\" class=\"svgl\">Closed model</text><rect x=\"38\" y=\"74\" width=\"84\" height=\"40\" rx=\"4\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M50 108 A32 32 0 0 1 110 108\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><g class=\"d1202-needle\"><line x1=\"80\" y1=\"108\" x2=\"80\" y2=\"82\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"52\" y=\"132\" class=\"hand\">$ per use</text><rect x=\"190\" y=\"40\" width=\"110\" height=\"100\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"204\" y=\"62\" class=\"svgl\">Open model</text><circle cx=\"245\" cy=\"98\" r=\"18\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"232\" y=\"103\" class=\"svgl\">free</text><text x=\"214\" y=\"132\" class=\"hand\">your own PC</text><text x=\"20\" y=\"28\" class=\"hand\">metered</text></svg>"
+  }
+ ],
+ "css": ".d1202-coin,.d1202-needle{transform-box:fill-box}\n.d1202-coin{animation:d1202-c 3.4s ease-in infinite}\n.d1202-needle{transform-origin:50% 100%;animation:d1202-n 3.6s ease-in-out infinite}\n@keyframes d1202-c{0%{transform:translateY(-6px);opacity:0}15%{opacity:1}70%,100%{transform:translateY(62px);opacity:0}}\n@keyframes d1202-n{0%{transform:rotate(-55deg)}70%,100%{transform:rotate(55deg)}}\n@media (prefers-reduced-motion:reduce){.d1202-coin{transform:translateY(40px);opacity:1}.d1202-needle{transform:rotate(30deg)}}",
+ "quiz": [
+  {
+   "q": "The founder keeps promising to help local schools, but this year she finally decided to ___ and donated a new library.",
+   "opts": [
+    "put her money where her mouth is",
+    "pull the plug",
+    "bite the bullet"
+   ],
+   "a": 0,
+   "why": "put one's money where one's mouth is 是說到做到、真金白銀付出。pull the plug 是終止，bite the bullet 是硬著頭皮面對不愉快的事。"
+  },
+  {
+   "q": "Because the cloud service is ___, a sudden spike in traffic can make the monthly bill jump.",
+   "opts": [
+    "outdated",
+    "metered",
+    "sandboxed"
+   ],
+   "a": 1,
+   "why": "metered 指按用量計費，用越多付越多。outdated 是過時，sandboxed 是被隔離在受限環境中。"
+  }
+ ]
+}
