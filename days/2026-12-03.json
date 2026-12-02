@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-03",
+ "topic": "醫療與生技新創",
+ "title": "BioButton Pro lets nurses keep tabs on patients",
+ "hook": "你看見一位護士手上沒有任何線路，只有一顆貼在病人胸口的小扣子在默默閃著。",
+ "bridge": "接著畫面一轉：一卷地毯在地上滾開，一路鋪向門口掛著「2027」的大門。",
+ "src": {
+  "name": "BioSpace (company press release)",
+  "url": "https://www.biospace.com/press-releases/biointellisense-receives-fda-clearance-for-biobutton-pro-system-adding-continuous-single-lead-ecg-plus-spo2-to-its-wearable-monitoring-platform-approaching-1-million-patients-monitored"
+ },
+ "p": [
+  "BioIntelliSense, a Colorado company, said on Wednesday that the FDA cleared its BioButton Pro, a rechargeable wearable worn on the chest. It adds single-lead ECG and blood oxygen readings to heart rate, breathing rate and skin temperature, so care teams can {0} patients in hospitals and at home.",
+  "The device is reused: staff clean and disinfect it, then recharge it before the next patient. Data goes wirelessly to a dashboard and into the patient's electronic record. The company says the original BioButton has monitored nearly one million patients over five years. A U.S. {1} is expected in the first half of 2027."
+ ],
+ "inText": [
+  "keep tabs on",
+  "rollout"
+ ],
+ "words": [
+  {
+   "term": "keep tabs on",
+   "ipa": "/kiːp tæbz ɑːn/",
+   "pos": "idiom · informal",
+   "zh": "隨時留意、持續掌握",
+   "def": "to watch someone or something so you always know what is happening",
+   "mn": "護士在螢幕上替 BioButton 的每個數值——心率、心電圖、血氧——各貼一張頁籤，隨時翻得到。每個數值都有一個頁籤，就是 keep tabs on。",
+   "ex": "My parents use a shared app to keep tabs on their small business's daily sales.",
+   "exZh": "我父母用一個共用的 App 隨時掌握他們小生意每天的銷售額。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"病人胸口的小扣子無線傳出數值，螢幕上每個數值都是一張頁籤\"><path d=\"M40 170 L40 100 Q40 80 62 76 L98 76 Q120 80 120 100 L120 170\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"80\" cy=\"108\" r=\"12\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M138 100 Q160 80 182 100\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\" class=\"d1203-wave\"/><path d=\"M146 112 Q160 98 174 112\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\" class=\"d1203-wave2\"/><rect x=\"190\" y=\"50\" width=\"116\" height=\"100\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"198\" y=\"34\" width=\"32\" height=\"18\" rx=\"4\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"232\" y=\"34\" width=\"32\" height=\"18\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" class=\"d1203-tab\"/><rect x=\"266\" y=\"34\" width=\"32\" height=\"18\" rx=\"4\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"200\" y=\"47\" class=\"svgl\" font-size=\"10\">HR</text><text x=\"236\" y=\"47\" class=\"svgl\" font-size=\"10\">ECG</text><text x=\"269\" y=\"47\" class=\"svgl\" font-size=\"10\">SpO2</text><path d=\"M200 105 L220 105 L228 85 L238 125 L248 105 L296 105\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"200\" y=\"140\" class=\"hand\">keep tabs</text></svg>"
+  },
+  {
+   "term": "rollout",
+   "ipa": "/ˈroʊlaʊt/",
+   "pos": "noun · business · tech",
+   "zh": "（產品）上市、逐步推出",
+   "def": "the gradual release of a new product or service to customers",
+   "mn": "一卷地毯從門口滾開，BioButton 站在地毯上，一路被鋪向 2027 上半年的大門。地毯一路滾開，就是 rollout。",
+   "ex": "The app's global rollout will start in Japan and then move to Europe.",
+   "exZh": "這款 App 的全球上市將先從日本開始，再推向歐洲。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一卷地毯向外滾開，鋪向寫著 H1 2027 的大門，地毯上放著 BioButton\"><rect x=\"230\" y=\"30\" width=\"70\" height=\"120\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"238\" y=\"94\" class=\"svgl\">H1 2027</text><rect x=\"30\" y=\"130\" width=\"190\" height=\"22\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" class=\"d1203-rug\"/><ellipse cx=\"34\" cy=\"141\" rx=\"14\" ry=\"22\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1203-btn\"><circle cx=\"120\" cy=\"116\" r=\"12\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"120\" cy=\"116\" r=\"4\" fill=\"var(--ink)\"/></g><text x=\"30\" y=\"40\" class=\"hand\">rollout</text></svg>"
+  }
+ ],
+ "css": ".d1203-tab,.d1203-btn,.d1203-rug,.d1203-wave,.d1203-wave2{transform-box:fill-box}\n.d1203-tab{transform-origin:50% 100%;animation:d1203-t 3.2s ease-in-out infinite}\n.d1203-wave{animation:d1203-w 3s ease-in-out infinite}\n.d1203-wave2{animation:d1203-w 3s ease-in-out .5s infinite}\n.d1203-rug{transform-origin:0 50%;animation:d1203-r 3.6s ease-in-out infinite}\n.d1203-btn{animation:d1203-b 3.6s ease-in-out infinite}\n@keyframes d1203-t{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}\n@keyframes d1203-w{0%,100%{opacity:.2}50%{opacity:1}}\n@keyframes d1203-r{0%{transform:scaleX(.1)}70%,100%{transform:scaleX(1)}}\n@keyframes d1203-b{0%{transform:translateX(-80px)}70%,100%{transform:translateX(70px)}}\n@media (prefers-reduced-motion:reduce){.d1203-rug{transform:none}.d1203-btn{transform:translateX(30px)}.d1203-wave,.d1203-wave2{opacity:1}}",
+ "quiz": [
+  {
+   "q": "The new parents installed a camera so they can ___ the baby while she naps.",
+   "opts": [
+    "turn a blind eye to",
+    "steal a march on",
+    "keep tabs on"
+   ],
+   "a": 2,
+   "why": "keep tabs on 是隨時留意、掌握動向。turn a blind eye to 是睜一隻眼閉一隻眼，steal a march on 是搶先對手一步。"
+  },
+  {
+   "q": "The company will begin the ___ of its new phone in three countries next month.",
+   "opts": [
+    "rollout",
+    "pushback",
+    "write-off"
+   ],
+   "a": 0,
+   "why": "rollout 是產品逐步推出上市。pushback 是反對、抗拒，write-off 是把損失勾銷。"
+  }
+ ]
+}
