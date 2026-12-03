@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-04",
+ "topic": "科技與 AI",
+ "title": "Nvidia's Huang spends 12 hours in the hot seat",
+ "hook": "一位執行長坐在國會的椅子上，椅面燙得冒煙，他被問了整整十二個小時。",
+ "bridge": "接著畫面一轉：煙塵雲飄過城市上空，灰燼一片片往下落。",
+ "src": {
+  "name": "NPR / WUNC",
+  "url": "https://www.wunc.org/national/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security"
+ },
+ "p": [
+  "Nvidia chief executive Jensen Huang was {0} on Tuesday, answering questions from two House committees behind closed doors for nearly 12 hours. He said Nvidia follows U.S. export laws and that, to his knowledge, its customer Megaspeed did not divert chips to China. Democrat Gregory Meeks said Huang acknowledged that some American AI chips had been diverted, something Huang had denied before.",
+  "Republican Brian Mast said many answers were \"I do not recall\" or \"I don't know.\" The {1} is not over. Huang was due at a public Senate hearing on Thursday, Meeks plans more hearings once Democrats take control in January, and Nvidia says it will hire a chief compliance officer and require customers to use software that tracks its chips."
+ ],
+ "inText": [
+  "in the hot seat",
+  "fallout"
+ ],
+ "words": [
+  {
+   "term": "in the hot seat",
+   "ipa": "/ɪn ðə hɑːt siːt/",
+   "pos": "idiom · informal · business",
+   "zh": "被追問、承受壓力的位置",
+   "def": "in a position where you must answer hard questions or take the blame",
+   "mn": "黃仁勳坐在國會的椅子上，椅面燙得冒煙，被輪番追問近十二小時，屁股一刻不得閒。椅子燙屁股，就是 in the hot seat。",
+   "ex": "After the outage, the CTO was in the hot seat at the board meeting.",
+   "exZh": "系統當機後，技術長在董事會上被追問得很辛苦。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一位執行長坐在冒著熱氣的椅子上，旁邊的時鐘寫著 12 小時\"><rect x=\"70\" y=\"120\" width=\"90\" height=\"14\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"76\" y1=\"134\" x2=\"70\" y2=\"172\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"154\" y1=\"134\" x2=\"160\" y2=\"172\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"76\" y1=\"120\" x2=\"70\" y2=\"62\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"118\" cy=\"62\" r=\"16\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"102\" y=\"80\" width=\"32\" height=\"40\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M92 118 Q96 106 92 96\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\" class=\"d1204-heat\"/><path d=\"M118 116 Q122 104 118 94\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\" class=\"d1204-heat2\"/><circle cx=\"240\" cy=\"70\" r=\"34\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"240\" y1=\"70\" x2=\"240\" y2=\"48\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"240\" y1=\"70\" x2=\"256\" y2=\"78\" stroke=\"var(--ink)\" stroke-width=\"2.5\" class=\"d1204-hand\"/><text x=\"214\" y=\"130\" class=\"svgl\" font-size=\"14\">12 hrs</text><text x=\"200\" y=\"158\" class=\"hand\">hot seat</text></svg>"
+  },
+  {
+   "term": "fallout",
+   "ipa": "/ˈfɔːlaʊt/",
+   "pos": "noun · business · news",
+   "zh": "（事件的）後續衝擊、餘波",
+   "def": "the bad effects or consequences that follow a major event",
+   "mn": "國會聽證像一場爆炸，煙塵一層層從天上掉下來，落在 Nvidia 頭上，一月還有更多聽證。事後從天上落下的灰，就是 fallout。",
+   "ex": "The fallout from the data leak lasted for months.",
+   "exZh": "那次資料外洩的後續衝擊持續了好幾個月。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一朵煙塵雲，灰燼一片片往下落在城市上，旁邊寫著一月還有聽證\"><ellipse cx=\"110\" cy=\"46\" rx=\"64\" ry=\"26\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><ellipse cx=\"150\" cy=\"36\" rx=\"40\" ry=\"22\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"100\" r=\"4\" fill=\"var(--ink)\" class=\"d1204-ash\"/><circle cx=\"110\" cy=\"96\" r=\"4\" fill=\"var(--ink)\" class=\"d1204-ash2\"/><circle cx=\"150\" cy=\"104\" r=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2\" class=\"d1204-ash3\"/><circle cx=\"180\" cy=\"98\" r=\"4\" fill=\"var(--ink)\" class=\"d1204-ash\"/><rect x=\"40\" y=\"140\" width=\"40\" height=\"32\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"90\" y=\"124\" width=\"36\" height=\"48\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"136\" y=\"146\" width=\"50\" height=\"26\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"172\" x2=\"200\" y2=\"172\" stroke=\"var(--line)\" stroke-width=\"2\"/><rect x=\"216\" y=\"100\" width=\"90\" height=\"46\" rx=\"8\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"232\" y=\"128\" class=\"svgl\" font-size=\"14\">Jan?</text><text x=\"206\" y=\"40\" class=\"hand\">fallout</text></svg>"
+  }
+ ],
+ "css": ".d1204-heat,.d1204-heat2,.d1204-ash,.d1204-ash2,.d1204-ash3,.d1204-hand{transform-box:fill-box}\n.d1204-heat{animation:d1204-h 3s ease-in-out infinite}\n.d1204-heat2{animation:d1204-h 3s ease-in-out 1s infinite}\n.d1204-hand{transform-origin:0 0;animation:d1204-r 4s linear infinite}\n.d1204-ash{animation:d1204-a 3.4s ease-in infinite}\n.d1204-ash2{animation:d1204-a 3.4s ease-in 1.1s infinite}\n.d1204-ash3{animation:d1204-a 3.4s ease-in 2.2s infinite}\n@keyframes d1204-h{0%{transform:translateY(0);opacity:0}50%{opacity:1}100%{transform:translateY(-14px);opacity:0}}\n@keyframes d1204-r{to{transform:rotate(360deg)}}\n@keyframes d1204-a{0%{transform:translateY(-10px);opacity:0}20%{opacity:1}100%{transform:translateY(34px);opacity:.2}}\n@media (prefers-reduced-motion:reduce){.d1204-heat,.d1204-heat2{opacity:1}.d1204-ash,.d1204-ash2,.d1204-ash3{opacity:1}}",
+ "quiz": [
+  {
+   "q": "The mayor was ___ after the budget numbers turned out to be wrong.",
+   "opts": [
+    "on the fence",
+    "in the hot seat",
+    "off the hook"
+   ],
+   "a": 1,
+   "why": "in the hot seat 是被追問、承受壓力。on the fence 是猶豫不決，off the hook 是脫身、不用負責。"
+  },
+  {
+   "q": "The company is still dealing with the ___ from its failed product launch.",
+   "opts": [
+    "upside",
+    "spin-off",
+    "fallout"
+   ],
+   "a": 2,
+   "why": "fallout 是事件的後續衝擊。upside 是好處，spin-off 是分拆出來的子公司或衍生作品。"
+  }
+ ]
+}
