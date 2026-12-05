@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-06",
+ "topic": "科技與 AI",
+ "title": "Apple calls dibs as TSMC breaks ground on fifth Arizona fab",
+ "hook": "新晶圓廠的工地上，一排剛做好的晶圓整齊排開，有人搶先把小旗子插在第一片上。",
+ "bridge": "接著畫面拉到太平洋：一艘載滿晶片的船，正從遠方的海面慢慢靠向美國的海岸。",
+ "src": {
+  "name": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+ },
+ "p": [
+  "TSMC broke ground on its fifth chip factory in Phoenix on Friday, adding another $100 billion to its Arizona plans, CNBC reported. Apple CEO Tim Cook said Apple told TSMC it wanted to be the fab's first customer, as if it had {0} the new plant's output. AMD's Lisa Su then asked for still more wafers, and TSMC CEO C.C. Wei joked that he had none left to share.",
+  "Commerce Secretary Howard Lutnick said less than 2% of the cutting-edge chips used in America are made there. The new site will include at least two advanced packaging fabs, work TSMC now does only in Asia, and the project is meant to {1} more of that supply chain."
+ ],
+ "inText": [
+  "called dibs on",
+  "onshore"
+ ],
+ "words": [
+  {
+   "term": "call dibs on",
+   "ipa": "/kɔːl dɪbz ɑːn/",
+   "pos": "idiom · informal · everyday",
+   "zh": "搶先聲明「這個我要」",
+   "def": "to claim something for yourself before anyone else can",
+   "mn": "Cook 一走進工地，就把寫著 Apple 的小旗子插在第一片晶圓上，大喊「這片我先要！」。搶先喊出「我要」，就是 call dibs on。",
+   "ex": "My brother always calls dibs on the window seat before we leave for the airport.",
+   "exZh": "我弟總是在我們出發去機場前，就先喊要坐靠窗的位子。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一排晶圓，第一片插著寫有 Apple 的小旗子，旁邊 AMD 的手想伸過來\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"var(--line)\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"125\" r=\"22\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"125\" r=\"22\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"210\" cy=\"125\" r=\"22\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"270\" cy=\"125\" r=\"22\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1206-flag\"><line x1=\"70\" y1=\"103\" x2=\"70\" y2=\"50\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M70 50 L124 58 L70 70 Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"74\" y=\"64\" class=\"svgl\" font-size=\"10\">Apple</text><g class=\"d1206-hand\"><path d=\"M200 60 L176 76 L196 82 Z\" fill=\"var(--bento)\" stroke=\"var(--mute)\" stroke-width=\"2\"/><text x=\"204\" y=\"56\" class=\"svgl\" font-size=\"12\">AMD?</text></g><text x=\"40\" y=\"178\" class=\"hand\">dibs!</text></svg>"
+  },
+  {
+   "term": "onshore",
+   "ipa": "/ɑːnˈʃɔːr/",
+   "pos": "verb · business",
+   "zh": "把生產移回本國",
+   "def": "to move production or jobs back to your own country from overseas",
+   "mn": "一艘載滿晶片的船從台灣那頭的海上出發，慢慢靠上美國海岸。船從海上被拉到岸上（on shore），就是把生產搬回本國。",
+   "ex": "The company plans to onshore its call centers after years of outsourcing abroad.",
+   "exZh": "這家公司在海外外包多年後，打算把客服中心搬回國內。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一艘載著晶片的小船從遠方海面駛上美國海岸，晶片被標示為 onshore\"><rect x=\"0\" y=\"110\" width=\"210\" height=\"80\" fill=\"var(--bento)\"/><path d=\"M0 112 Q20 104 40 112 T80 112 T120 112 T160 112 T200 112\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><path d=\"M210 110 L320 110 L320 190 L180 190 Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1206-boat\"><path d=\"M20 100 L130 100 L112 124 L38 124 Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"52\" y=\"64\" width=\"40\" height=\"36\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"64\" x2=\"60\" y2=\"56\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"72\" y1=\"64\" x2=\"72\" y2=\"56\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"84\" y1=\"64\" x2=\"84\" y2=\"56\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"56\" y=\"87\" class=\"svgl\" font-size=\"11\">chip</text></g><text x=\"236\" y=\"150\" class=\"svgl\" font-size=\"14\">USA</text><text x=\"90\" y=\"40\" class=\"hand\">onshore</text></svg>"
+  }
+ ],
+ "css": ".d1206-flag,.d1206-hand,.d1206-boat{transform-box:fill-box}\n.d1206-flag{transform-origin:bottom center;animation:d1206-f 3s ease-in-out infinite}\n.d1206-hand{animation:d1206-h 3s ease-in-out infinite}\n.d1206-boat{animation:d1206-b 4s ease-in-out infinite}\n@keyframes d1206-f{0%{transform:translateY(-30px) rotate(-8deg);opacity:0}30%{transform:translateY(0) rotate(6deg);opacity:1}50%,100%{transform:translateY(0) rotate(0);opacity:1}}\n@keyframes d1206-h{0%,100%{transform:translateX(0)}50%{transform:translateX(-14px)}}\n@keyframes d1206-b{0%{transform:translateX(-10px)}60%,100%{transform:translateX(70px)}}\n@media (prefers-reduced-motion:reduce){.d1206-flag{opacity:1}.d1206-boat{transform:translateX(50px)}}",
+ "quiz": [
+  {
+   "q": "My brother always ___ the window seat before we even reach the airport.",
+   "opts": [
+    "calls dibs on",
+    "turns a blind eye to",
+    "takes a rain check on"
+   ],
+   "a": 0,
+   "why": "calls dibs on 是搶先聲明要某物。turns a blind eye to 是睜一隻眼閉一隻眼，takes a rain check on 是改天再約。"
+  },
+  {
+   "q": "After years overseas, the firm decided to ___ its manufacturing to cut shipping risk.",
+   "opts": [
+    "mothball",
+    "offshore",
+    "onshore"
+   ],
+   "a": 2,
+   "why": "onshore 是把生產移回本國。mothball 是封存閒置，offshore 則相反，是把生產移到海外。"
+  }
+ ]
+}
