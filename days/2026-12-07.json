@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-07",
+ "topic": "醫療與生技新創",
+ "title": "Diatiro's KidneyPod helps surgeons buy time with donor kidneys",
+ "hook": "手術室裡，一顆捐贈的腎臟躺在裝滿冰塊的小盒子裡，旁邊的時鐘正滴答走著。",
+ "bridge": "接著換成另一個畫面：一團熱氣朝腎臟衝過來，卻被中間一塊厚厚的冰墊擋了下來。",
+ "src": {
+  "name": "Securities.io",
+  "url": "https://securities.io/fda-clears-diatiros-kidneypod-to-cool-donor-kidneys-during-surgery"
+ },
+ "p": [
+  "San Francisco startup Diatiro announced on December 2 that the FDA had cleared KidneyPod, which it calls the first device designed to keep a donor kidney cold during implantation. Founder and CEO Keith Hansen, a transplant surgeon, said the clearance was a proud milestone for his team. Chilled inserts around the kidney are meant to {0} before the blood vessels are connected.",
+  "According to Diatiro, the single-use device holds the kidney at 2 to 8 degrees Celsius for up to 60 minutes, with no pumps or tubing. The company describes that as a one-hour thermal {1}, because a warming kidney can suffer cell death and recover more slowly after transplant. KidneyPod is Diatiro's first product, and the company is now moving into commercial launch."
+ ],
+ "inText": [
+  "buy time",
+  "buffer"
+ ],
+ "words": [
+  {
+   "term": "buy time",
+   "ipa": "/baɪ taɪm/",
+   "pos": "idiom · everyday · business",
+   "zh": "爭取時間、拖延一下",
+   "def": "to delay something so you have longer to act or deal with a problem",
+   "mn": "手術室裡，腎臟躺在冰塊小盒中，時鐘滴答走，醫生拿冰塊去「買」六十分鐘。花冰塊換來時間，就是 buy time。",
+   "ex": "The team offered a small discount to buy time while they fixed the bug.",
+   "exZh": "團隊先給了一點折扣，好爭取時間修好程式錯誤。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一顆腎臟躺在裝滿冰塊的小盒子裡，旁邊的時鐘寫著 60 分鐘，代表爭取到的時間\"><line x1=\"20\" y1=\"165\" x2=\"300\" y2=\"165\" stroke=\"var(--line)\" stroke-width=\"2\"/><rect x=\"40\" y=\"95\" width=\"150\" height=\"62\" rx=\"12\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><ellipse cx=\"115\" cy=\"95\" rx=\"38\" ry=\"26\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M100 88 q10 6 0 14\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\"/><g class=\"d1207-ice\"><rect x=\"52\" y=\"108\" width=\"22\" height=\"22\" rx=\"4\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"156\" y=\"108\" width=\"22\" height=\"22\" rx=\"4\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"80\" y=\"146\" class=\"svgl\" font-size=\"11\">2-8°C</text><circle cx=\"248\" cy=\"80\" r=\"40\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"248\" y1=\"80\" x2=\"248\" y2=\"52\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1207-hand\"><line x1=\"248\" y1=\"80\" x2=\"268\" y2=\"90\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"226\" y=\"140\" class=\"svgl\" font-size=\"14\">60 min</text><text x=\"30\" y=\"40\" class=\"hand\">buy time</text></svg>"
+  },
+  {
+   "term": "buffer",
+   "ipa": "/ˈbʌfər/",
+   "pos": "noun · business",
+   "zh": "緩衝（空間、時間或餘裕）",
+   "def": "something that gives extra room or protection against a problem",
+   "mn": "一團熱氣衝向腎臟，被中間一塊厚厚的冰墊「碰」一聲擋住。擋在中間吸收衝擊的那塊墊子，就是 buffer。",
+   "ex": "She keeps a three-month cash buffer in case her client pays late.",
+   "exZh": "她留了三個月的現金緩衝，以防客戶延遲付款。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一團熱氣衝向腎臟，被中間一塊厚厚的冰墊擋住，冰墊標示為 buffer\"><line x1=\"20\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"var(--line)\" stroke-width=\"2\"/><ellipse cx=\"260\" cy=\"130\" rx=\"34\" ry=\"26\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1207-heat\"><circle cx=\"50\" cy=\"120\" r=\"24\" fill=\"var(--bento)\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/><path d=\"M42 126 q4 -10 8 0 q4 -10 8 0\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\"/></g><g class=\"d1207-pad\"><rect x=\"150\" y=\"80\" width=\"30\" height=\"80\" rx=\"8\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"128\" y=\"68\" class=\"svgl\" font-size=\"14\">buffer</text><text x=\"30\" y=\"40\" class=\"hand\">heat</text><text x=\"226\" y=\"40\" class=\"hand\">kidney</text></svg>"
+  }
+ ],
+ "css": ".d1207-ice,.d1207-hand,.d1207-heat,.d1207-pad{transform-box:fill-box}\n.d1207-ice{transform-origin:center;animation:d1207-i 3s ease-in-out infinite}\n.d1207-hand{transform-origin:top left;animation:d1207-h 4s ease-in-out infinite}\n.d1207-heat{animation:d1207-t 3.5s ease-in-out infinite}\n.d1207-pad{transform-origin:center;animation:d1207-p 3.5s ease-in-out infinite}\n@keyframes d1207-i{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}\n@keyframes d1207-h{0%{transform:rotate(0)}100%{transform:rotate(40deg)}}\n@keyframes d1207-t{0%{transform:translateX(0);opacity:1}45%{transform:translateX(70px);opacity:1}60%{transform:translateX(62px);opacity:1}100%{transform:translateX(0);opacity:1}}\n@keyframes d1207-p{0%,35%{transform:scaleX(1)}50%{transform:scaleX(1.5)}70%,100%{transform:scaleX(1)}}\n@media (prefers-reduced-motion:reduce){.d1207-heat{transform:translateX(40px)}}",
+ "quiz": [
+  {
+   "q": "The startup took a small bridge loan to ___ until its next funding round closed.",
+   "opts": [
+    "buy time",
+    "kill time",
+    "beat the clock"
+   ],
+   "a": 0,
+   "why": "buy time 是爭取時間撐過去。kill time 是打發空閒時間，beat the clock 是趕在時限前完成。"
+  },
+  {
+   "q": "Leaving home an hour early gave us a comfortable ___ against traffic.",
+   "opts": [
+    "bottleneck",
+    "detour",
+    "buffer"
+   ],
+   "a": 2,
+   "why": "buffer 是緩衝餘裕。bottleneck 是造成堵塞的瓶頸，detour 是繞路。"
+  }
+ ]
+}
