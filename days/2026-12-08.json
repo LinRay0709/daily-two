@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-08",
+ "topic": "科技與 AI",
+ "title": "TSMC puts down roots in Arizona with a fifth-phase groundbreaking",
+ "hook": "亞利桑那的沙漠裡，一顆晶片被種進土中，底下的樹根正一寸一寸往深處鑽。",
+ "bridge": "接著換個畫面：一顆晶片被放上斜坡，沿著坡道越滑越快，一路往坡頂的 2027 衝去。",
+ "src": {
+  "name": "Construction Review Online",
+  "url": "https://constructionreviewonline.com/tsmc-breaks-ground-on-fifth-phase-of-265-billion-arizona-semiconductor-expansion/"
+ },
+ "p": [
+  "TSMC held a groundbreaking in Phoenix on December 4 for the fifth phase of its Arizona campus. Construction Review Online reported that the Taiwanese chipmaker's total commitment to the state is now about US$265 billion, up from the $12 billion it first announced in 2020. The scale suggests TSMC plans to {0} in the desert rather than visit for a few years.",
+  "The report says the first Arizona fab is already in mass production, and the second is scheduled to start in the third quarter of 2027. A new fab rarely makes chips at full speed on day one, so output has to {1} gradually. The outlet added that Arizona will test whether TSMC can match the costs and quality it achieves in Taiwan."
+ ],
+ "inText": [
+  "put down roots",
+  "ramp up"
+ ],
+ "words": [
+  {
+   "term": "put down roots",
+   "ipa": "/pʊt daʊn ruːts/",
+   "pos": "idiom · everyday · business",
+   "zh": "在某地紮根、長期定居或經營",
+   "def": "to settle somewhere and build a lasting presence there",
+   "mn": "亞利桑那的沙漠裡，一顆晶片被種進土中，樹根一寸一寸往地底鑽，連第五期都種下去了。根扎進土裡，就是長期紮根，put down roots。",
+   "ex": "After years of moving between cities, she finally put down roots in Lisbon.",
+   "exZh": "輾轉多個城市多年後，她終於在里斯本安定下來。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"亞利桑那沙漠的地面上，一顆晶片長出樹根往土裡越扎越深，標示 put down roots\"><rect x=\"0\" y=\"110\" width=\"320\" height=\"80\" fill=\"var(--bento)\"/><line x1=\"0\" y1=\"110\" x2=\"320\" y2=\"110\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"86\" x2=\"160\" y2=\"110\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"128\" y=\"36\" width=\"64\" height=\"50\" rx=\"6\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"144\" y=\"50\" width=\"32\" height=\"22\" rx=\"3\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><line x1=\"120\" y1=\"48\" x2=\"128\" y2=\"48\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"120\" y1=\"74\" x2=\"128\" y2=\"74\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"192\" y1=\"48\" x2=\"200\" y2=\"48\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"192\" y1=\"74\" x2=\"200\" y2=\"74\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1208-root\"><path d=\"M160 110 L160 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M160 122 Q130 134 112 160\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M160 122 Q190 134 208 160\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"24\" y=\"40\" class=\"hand\">Arizona</text><text x=\"236\" y=\"40\" class=\"svgl\" font-size=\"14\">$265B</text><text x=\"20\" y=\"182\" class=\"svgl\" font-size=\"12\">put down roots</text></svg>"
+  },
+  {
+   "term": "ramp",
+   "ipa": "/ræmp/",
+   "pos": "noun · verb · business",
+   "zh": "（產量）逐步拉升、爬坡",
+   "def": "to increase gradually, or the gradual climb in output after a launch",
+   "mn": "一顆晶片被放上斜坡，沿坡道越滑越快，一路往坡頂的 Q3 2027 衝去。產量像爬坡一樣慢慢往上拉，就是 ramp。",
+   "ex": "The bakery will ramp up hiring before the holiday rush.",
+   "exZh": "麵包店會在假期旺季前逐步增加招聘。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一顆晶片沿著斜坡越爬越快，坡頂標示 Q3 2027，斜坡就是 ramp\"><path d=\"M30 160 L290 160 L290 70 Z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><g class=\"d1208-chip\"><g transform=\"rotate(-19 80 130)\"><rect x=\"60\" y=\"112\" width=\"40\" height=\"30\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"71\" y=\"121\" width=\"18\" height=\"12\" rx=\"2\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2\"/></g></g><line x1=\"290\" y1=\"70\" x2=\"290\" y2=\"160\" stroke=\"var(--mute)\" stroke-width=\"2\"/><text x=\"214\" y=\"56\" class=\"hand\">Q3 2027</text><text x=\"30\" y=\"60\" class=\"svgl\" font-size=\"16\">ramp</text><text x=\"30\" y=\"82\" class=\"hand\">output ↑</text></svg>"
+  }
+ ],
+ "css": ".d1208-root,.d1208-chip{transform-box:fill-box}\n.d1208-root{transform-origin:top center;animation:d1208-r 3.5s ease-in-out infinite}\n.d1208-chip{transform-origin:center;animation:d1208-c 3.5s ease-in infinite}\n@keyframes d1208-r{0%{transform:scaleY(.2);opacity:.6}70%,100%{transform:scaleY(1);opacity:1}}\n@keyframes d1208-c{0%{transform:translate(0,0)}85%,100%{transform:translate(170px,-58px)}}\n@media (prefers-reduced-motion:reduce){.d1208-chip{transform:translate(90px,-30px)}}",
+ "quiz": [
+  {
+   "q": "After a decade of short contracts abroad, he decided to ___ in his hometown.",
+   "opts": [
+    "put down roots",
+    "cut corners",
+    "burn bridges"
+   ],
+   "a": 0,
+   "why": "put down roots 是安定下來、長期經營。cut corners 是偷工減料，burn bridges 是斷絕後路。"
+  },
+  {
+   "q": "The factory will ___ production slowly over the next six months as new machines come online.",
+   "opts": [
+    "wind down",
+    "phase out",
+    "ramp up"
+   ],
+   "a": 2,
+   "why": "ramp up 是逐步拉高產量。wind down 是逐漸收尾，phase out 是逐步淘汰。"
+  }
+ ]
+}
