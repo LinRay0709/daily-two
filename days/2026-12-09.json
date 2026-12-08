@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-09",
+ "topic": "醫療與生技新創",
+ "title": "VDyne throws down the gauntlet to Edwards with a $167M raise",
+ "hook": "一隻鎧甲手套「啪」地被扔在地上，正好落在對手的心臟瓣膜腳邊。",
+ "bridge": "接著換個畫面：一份厚厚的試驗文件，有人在底線下面簽上大大的 $167M。",
+ "src": {
+  "name": "MedTech Dive",
+  "url": "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/"
+ },
+ "p": [
+  "Medical device maker VDyne announced a $167 million financing round on December 1, led by Vensana Capital, MedTech Dive reported. The company is developing TriNova, a transcatheter tricuspid valve replacement system. By funding a head-to-head pivotal trial, VDyne appears ready to {0} to Edwards Lifesciences, whose Evoque valve won FDA approval in 2024 as the first replacement valve of its type for tricuspid regurgitation in the U.S.",
+  "The U.S. trial will enroll 520 people, and enrollment began in July. The new money will {1} that study and a second, 120-patient study supporting a European CE mark. Early results are small: doctors implanted TriNova in five of six patients, and none needed a permanent pacemaker, according to the report."
+ ],
+ "inText": [
+  "throw down the gauntlet",
+  "underwrite"
+ ],
+ "words": [
+  {
+   "term": "throw down the gauntlet",
+   "ipa": "/θroʊ daʊn ðə ˈɡɔːntlət/",
+   "pos": "idiom · everyday · business",
+   "zh": "下戰帖、公開向對手挑戰",
+   "def": "to openly challenge someone to compete or fight",
+   "mn": "VDyne 抓起一隻鎧甲手套，「啪」地扔在 Evoque 的腳邊，旁邊還寫著 520 位病人的頭對頭試驗。手套落地就是下戰帖，throw down the gauntlet。",
+   "ex": "The small airline threw down the gauntlet by cutting its fares in half.",
+   "exZh": "這家小型航空公司把票價砍半，向對手下了戰帖。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一隻鎧甲手套被扔到地上，落在對面 Evoque 心臟瓣膜腳邊，旁邊是 VDyne 的 TriNova，標示 throw down the gauntlet\"><line x1=\"0\" y1=\"150\" x2=\"320\" y2=\"150\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"24\" y=\"96\" width=\"56\" height=\"54\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"52\" cy=\"123\" r=\"12\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"26\" y=\"88\" class=\"svgl\" font-size=\"13\">TriNova</text><rect x=\"240\" y=\"96\" width=\"56\" height=\"54\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"268\" cy=\"123\" r=\"12\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"240\" y=\"88\" class=\"svgl\" font-size=\"13\">Evoque</text><g class=\"d1209-glove\"><path d=\"M138 112 L138 92 Q138 86 144 86 L146 86 L146 80 Q146 74 152 74 Q158 74 158 80 L158 78 Q158 72 164 72 Q170 72 170 78 L170 84 Q176 82 178 88 L178 112 Z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><rect x=\"136\" y=\"112\" width=\"44\" height=\"12\" rx=\"3\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"108\" y=\"176\" class=\"hand\">520 patients, head to head</text></svg>"
+  },
+  {
+   "term": "underwrite",
+   "ipa": "/ˈʌndərˌraɪt/",
+   "pos": "verb · finance · business",
+   "zh": "出資擔保、全額承擔費用",
+   "def": "to agree to pay for something, or guarantee to cover its cost",
+   "mn": "那份 520 人的試驗文件，有人在底線「下面」(under) 大筆一揮 (write) 簽上 $167M。在底下簽名掛保證，把錢扛起來，就是 underwrite。",
+   "ex": "A local foundation agreed to underwrite the museum's new exhibit.",
+   "exZh": "一家地方基金會同意出資支應博物館的新展覽。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一份試驗文件，簽名被寫在底線之下，旁邊標示 $167M，表示在底下簽字擔保 underwrite\"><rect x=\"70\" y=\"14\" width=\"180\" height=\"150\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"86\" y=\"40\" class=\"svgl\" font-size=\"14\">Trial · 520 pts</text><line x1=\"86\" y1=\"56\" x2=\"234\" y2=\"56\" stroke=\"var(--line)\" stroke-width=\"2\"/><line x1=\"86\" y1=\"72\" x2=\"214\" y2=\"72\" stroke=\"var(--line)\" stroke-width=\"2\"/><line x1=\"86\" y1=\"88\" x2=\"224\" y2=\"88\" stroke=\"var(--line)\" stroke-width=\"2\"/><line x1=\"86\" y1=\"128\" x2=\"234\" y2=\"128\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"86\" y=\"120\" class=\"svgl\" font-size=\"12\">under</text><rect x=\"86\" y=\"134\" width=\"96\" height=\"22\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" class=\"d1209-sig\"/><text x=\"94\" y=\"150\" class=\"hand\">$167M</text><g class=\"d1209-pen\"><path d=\"M206 150 L240 112 L248 118 L214 158 Z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g></svg>"
+  }
+ ],
+ "css": ".d1209-glove,.d1209-pen,.d1209-sig{transform-box:fill-box}\n.d1209-glove{transform-origin:center;animation:d1209-g 3.5s ease-in infinite}\n.d1209-pen{transform-origin:center;animation:d1209-p 3.5s ease-in-out infinite}\n.d1209-sig{transform-origin:left center;animation:d1209-s 3.5s ease-in-out infinite}\n@keyframes d1209-g{0%{transform:translate(-20px,-60px) rotate(-30deg);opacity:0}15%{opacity:1}55%,100%{transform:translate(0,22px) rotate(12deg);opacity:1}}\n@keyframes d1209-p{0%,100%{transform:translate(-10px,0)}50%{transform:translate(30px,0)}}\n@keyframes d1209-s{0%,10%{transform:scaleX(.1);opacity:.4}60%,100%{transform:scaleX(1);opacity:1}}\n@media (prefers-reduced-motion:reduce){.d1209-glove{transform:translate(0,22px) rotate(12deg)}}",
+ "quiz": [
+  {
+   "q": "After the rival slashed prices, our CEO decided to ___ and launch a cheaper plan of our own.",
+   "opts": [
+    "throw in the towel",
+    "throw down the gauntlet",
+    "throw cold water on it"
+   ],
+   "a": 1,
+   "why": "throw down the gauntlet 是下戰帖、公開挑戰。throw in the towel 是認輸放棄，throw cold water on 是潑冷水。"
+  },
+  {
+   "q": "A philanthropist offered to ___ the entire cost of the school's new science lab.",
+   "opts": [
+    "undermine",
+    "outsource",
+    "underwrite"
+   ],
+   "a": 2,
+   "why": "underwrite 是出資擔保、扛下費用。undermine 是暗中削弱，outsource 是外包。"
+  }
+ ]
+}
