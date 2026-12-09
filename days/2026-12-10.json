@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-10",
+ "topic": "科技與 AI",
+ "title": "Amazon's robot dogs try to get a leg up on last-mile delivery",
+ "hook": "一隻四足機器狗把一條前腿「咚」地抬上台階，把輪子對手遠遠甩在階下。",
+ "bridge": "接著換個畫面：貨車後門打開，一箱包裹正準備被「卸」下來交給機器狗。",
+ "src": {
+  "name": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+ },
+ "p": [
+  "Amazon said on December 7 that it is running a small-scale field test of four-legged delivery robots in Austin, Texas, CNBC reported. The robots come from Rivr, a Swiss startup that Amazon acquired in March. The pilot looks like an effort to {0} rivals in the race to automate last-mile delivery.",
+  "Amazon says the robots will help delivery associates {1} packages from vans and carry them to doorsteps, working alongside people rather than replacing drivers. Rivr says the robots can climb stairs and handle curbs, and customers can opt out of the trial. Amazon said it is intentionally taking its time to get this right."
+ ],
+ "inText": [
+  "get a leg up on",
+  "offload"
+ ],
+ "words": [
+  {
+   "term": "get a leg up on",
+   "ipa": "/ɡɛt ə lɛɡ ʌp ɑn/",
+   "pos": "idiom · everyday · business",
+   "zh": "搶得先機、取得領先優勢",
+   "def": "to gain an advantage over someone, especially by acting first",
+   "mn": "Amazon 的四足機器狗把一條前腿先抬上台階，輪子形狀的對手還卡在階下。腿先上去（leg up）就是搶得先機，get a leg up on。",
+   "ex": "Students who start studying early get a leg up on their classmates.",
+   "exZh": "提早開始念書的學生比同學更占優勢。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一隻四足機器狗把一條前腿抬上台階，輪子的對手卡在階下，標示 get a leg up\"><line x1=\"0\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"190\" y=\"124\" width=\"130\" height=\"36\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"20\" y=\"118\" width=\"56\" height=\"26\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/><circle cx=\"34\" cy=\"150\" r=\"9\" fill=\"var(--card)\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"150\" r=\"9\" fill=\"var(--card)\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/><text x=\"20\" y=\"108\" class=\"svgl\" font-size=\"12\">rivals</text><g><rect x=\"100\" y=\"92\" width=\"76\" height=\"34\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"178\" cy=\"90\" r=\"11\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"108\" y1=\"126\" x2=\"106\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"126\" y1=\"126\" x2=\"126\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"126\" x2=\"150\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1210-leg\"><line x1=\"170\" y1=\"126\" x2=\"196\" y2=\"120\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"190\" y=\"114\" width=\"14\" height=\"8\" rx=\"3\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g></g><text x=\"196\" y=\"108\" class=\"hand\">leg up!</text></svg>"
+  },
+  {
+   "term": "offload",
+   "ipa": "/ˈɔːfˌloʊd/",
+   "pos": "verb · business · logistics",
+   "zh": "卸下、把工作或負擔轉給別人",
+   "def": "to unload goods, or to pass a task or burden to someone else",
+   "mn": "貨車後門一開，一箱 load 從車上「離開」(off) 被交給機器狗。把負擔從自己身上卸下來轉手，就是 offload。",
+   "ex": "The manager tried to offload the boring reports onto the new intern.",
+   "exZh": "經理想把無聊的報告丟給新來的實習生。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一輛貨車上的包裹被一隻四足機器狗卸下（off-load），標示 offload\"><line x1=\"0\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"16\" y=\"60\" width=\"130\" height=\"86\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"48\" cy=\"150\" r=\"12\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"116\" cy=\"150\" r=\"12\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"50\" y=\"52\" class=\"svgl\" font-size=\"13\">van</text><rect x=\"30\" y=\"88\" width=\"30\" height=\"26\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1210-box\"><rect x=\"74\" y=\"92\" width=\"32\" height=\"28\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"80\" y=\"111\" class=\"svgl\" font-size=\"11\">LOAD</text></g><rect x=\"200\" y=\"112\" width=\"70\" height=\"28\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"274\" cy=\"110\" r=\"10\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"208\" y1=\"140\" x2=\"206\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"224\" y1=\"140\" x2=\"224\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"248\" y1=\"140\" x2=\"248\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"264\" y1=\"140\" x2=\"266\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"160\" y=\"84\" class=\"hand\">off →</text></svg>"
+  }
+ ],
+ "css": ".d1210-leg,.d1210-box{transform-box:fill-box}\n.d1210-leg{transform-origin:left center;animation:d1210-l 3.5s ease-in-out infinite}\n.d1210-box{transform-origin:center;animation:d1210-b 3.5s ease-in-out infinite}\n@keyframes d1210-l{0%,100%{transform:translate(-10px,26px) rotate(-10deg)}45%,75%{transform:translate(0,0) rotate(0)}}\n@keyframes d1210-b{0%,15%{transform:translate(0,0);opacity:1}70%,100%{transform:translate(110px,28px);opacity:1}}\n@media (prefers-reduced-motion:reduce){.d1210-box{transform:translate(110px,28px)}}",
+ "quiz": [
+  {
+   "q": "Starting the beta early helped the small startup ___ its bigger competitors.",
+   "opts": [
+    "get a leg up on",
+    "pull the leg of",
+    "give a hand to"
+   ],
+   "a": 0,
+   "why": "get a leg up on 是搶得先機、取得優勢。pull someone's leg 是開玩笑，give a hand to 是幫忙。"
+  },
+  {
+   "q": "The bank plans to ___ its risky loans to an outside investor.",
+   "opts": [
+    "overload",
+    "outgrow",
+    "offload"
+   ],
+   "a": 2,
+   "why": "offload 是把負擔或資產轉手給別人。overload 是超載，outgrow 是長大到不再適合。"
+  }
+ ]
+}
