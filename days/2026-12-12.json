@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-12",
+ "topic": "科技與 AI",
+ "title": "Investors are piling into Rogo, the AI platform for Wall Street",
+ "hook": "一間小小的新創辦公室門口，投資人從左右兩邊爭先恐後擠了進去。",
+ "bridge": "接著換個畫面：街頭有人拿著擴音器，對路人大聲喊出一個漂亮的數字。",
+ "src": {
+  "name": "Tech Startups",
+  "url": "https://techstartups.com/2026/12/11/startup-funding-news-today-december-11-2026-rogo-zainar-zainar-runlayer-sonomotion-more"
+ },
+ "p": [
+  "Rogo, a New York startup that sells AI tools to financial institutions, said on December 10 that it raised $400 million in a Series E round at a $3.75 billion valuation. Bessemer Venture Partners and General Catalyst co-led the round, and Sequoia, Khosla Ventures and Thrive Capital also took part. Investors are {0} a company that calls itself the AI platform for Wall Street.",
+  "In its announcement, Rogo said its annual recurring revenue has passed $100 million, close to six times the level at the start of the year. It also said more than 500 institutions use its platform. Those numbers come from the company itself, and Rogo {1} the milestone as proof of demand."
+ ],
+ "inText": [
+  "piling into",
+  "touts"
+ ],
+ "words": [
+  {
+   "term": "pile into",
+   "ipa": "/paɪl ˈɪntu/",
+   "pos": "phrasal verb · informal · business",
+   "zh": "一窩蜂湧入、爭相投入",
+   "def": "to rush into a place, market or deal in large numbers, all at the same time",
+   "mn": "Rogo 的小辦公室門口，Bessemer、General Catalyst 一群投資人從兩邊一個壓一個（pile）擠進（into）門裡。人堆成一堆擠進去，就是一窩蜂湧入。",
+   "ex": "Thousands of fans piled into the tiny stadium an hour before the concert.",
+   "exZh": "演唱會開始前一小時，成千上萬的粉絲湧進那座小球場。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一群投資人從兩側擠進一間小小的 Rogo 辦公室，標示 piling into\"><line x1=\"0\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"120\" y=\"70\" width=\"80\" height=\"90\" rx=\"6\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"148\" y=\"116\" width=\"24\" height=\"44\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"134\" y=\"98\" class=\"svgl\" font-size=\"14\">Rogo</text><text x=\"130\" y=\"60\" class=\"hand\">$400M</text><g class=\"d1212-l1\"><circle cx=\"50\" cy=\"108\" r=\"11\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"38\" y=\"120\" width=\"24\" height=\"30\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1212-l2\"><circle cx=\"86\" cy=\"108\" r=\"11\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"74\" y=\"120\" width=\"24\" height=\"30\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1212-r1\"><circle cx=\"270\" cy=\"108\" r=\"11\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"258\" y=\"120\" width=\"24\" height=\"30\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1212-r2\"><circle cx=\"234\" cy=\"108\" r=\"11\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"222\" y=\"120\" width=\"24\" height=\"30\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g></svg>"
+  },
+  {
+   "term": "tout",
+   "ipa": "/taʊt/",
+   "pos": "verb · informal · business",
+   "zh": "大力吹噓、極力宣傳",
+   "def": "to praise something loudly and repeatedly to persuade people it is good",
+   "mn": "街頭叫賣的票販子（tout）拿著擴音器，對路人大喊「$100M ARR！」。名詞的叫賣客，變成動詞，就是大聲吹噓。",
+   "ex": "The restaurant touts its pasta as the best in the city.",
+   "exZh": "那間餐廳大肆宣傳自家義大利麵是全市最好吃的。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一個街頭叫賣的人拿著擴音器大喊 $100M ARR，標示 tout\"><line x1=\"0\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"90\" cy=\"96\" r=\"14\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"74\" y=\"110\" width=\"32\" height=\"46\" rx=\"10\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M104 124 L128 112\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M128 100 L170 82 L170 128 L128 118 Z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1212-wave\"><path d=\"M180 92 Q192 105 180 118\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/><path d=\"M194 82 Q212 105 194 128\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/></g><rect x=\"214\" y=\"50\" width=\"96\" height=\"40\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"224\" y=\"76\" class=\"svgl\" font-size=\"15\">$100M ARR</text><text x=\"30\" y=\"60\" class=\"hand\">step right up!</text></svg>"
+  }
+ ],
+ "css": ".d1212-l1,.d1212-l2,.d1212-r1,.d1212-r2,.d1212-wave{transform-box:fill-box;transform-origin:center}\n.d1212-l1{animation:d1212-a 3.5s ease-in-out infinite}\n.d1212-l2{animation:d1212-a 3.5s ease-in-out .3s infinite}\n.d1212-r1{animation:d1212-b 3.5s ease-in-out infinite}\n.d1212-r2{animation:d1212-b 3.5s ease-in-out .3s infinite}\n.d1212-wave{animation:d1212-w 2.5s ease-out infinite}\n@keyframes d1212-a{0%,100%{transform:translateX(0)}60%{transform:translateX(50px)}}\n@keyframes d1212-b{0%,100%{transform:translateX(0)}60%{transform:translateX(-50px)}}\n@keyframes d1212-w{0%{transform:scale(.8);opacity:1}100%{transform:scale(1.3);opacity:0}}\n@media (prefers-reduced-motion:reduce){.d1212-l1{transform:translateX(40px)}.d1212-l2{transform:translateX(30px)}.d1212-r1{transform:translateX(-40px)}.d1212-r2{transform:translateX(-30px)}}",
+ "quiz": [
+  {
+   "q": "As soon as the doors opened, shoppers ___ the store looking for discounts.",
+   "opts": [
+    "piled into",
+    "backed out of",
+    "fell behind"
+   ],
+   "a": 0,
+   "why": "pile into 是一窩蜂擠進去。back out of 是退出、反悔，fall behind 是落後。"
+  },
+  {
+   "q": "The airline ___ its new seats as the most comfortable in the sky.",
+   "opts": [
+    "scraps",
+    "tolerates",
+    "touts"
+   ],
+   "a": 2,
+   "why": "tout 是大力吹噓。scrap 是廢掉，tolerate 是容忍，都不是在宣傳。"
+  }
+ ]
+}
