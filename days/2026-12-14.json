@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-14",
+ "topic": "科技與 AI",
+ "title": "Broadcom puts skin in the game as AI chip sales soar",
+ "hook": "賭桌上，晶片大廠把一整疊籌碼推到桌子中央，手還按在上面不肯放。",
+ "bridge": "接著換個畫面：棒球場上，一顆球飛向後方的大球網，被穩穩接住。",
+ "src": {
+  "name": "The Next Web",
+  "url": "https://thenextweb.com/news/broadcom-ai-chip-target-125bn-lease-guarantees-50bn"
+ },
+ "p": [
+  "Broadcom said on Wednesday that it now expects to sell $125 billion of AI chips in its 2027 fiscal year, up from an earlier target of $115 billion. AI chip revenue last quarter was $22.3 billion, up 245%. CEO Hock Tan said demand from his biggest AI customers still exceeds supply. The company is also willing to {0}, offering vendor financing to two customers it did not name.",
+  "CFO Amie Thuener said the financing includes residual value guarantees, which cover the shortfall if leased equipment ends up worth less than expected. Broadcom's exposure was $1.5 billion on November 1, and she expects it to reach about $50 billion by the end of fiscal 2027. In October, Broadcom also agreed to {1} the value of its chips in a $63 billion leasing deal for Anthropic."
+ ],
+ "inText": [
+  "put skin in the game",
+  "backstop"
+ ],
+ "words": [
+  {
+   "term": "skin in the game",
+   "ipa": "/skɪn ɪn ðə ɡeɪm/",
+   "pos": "idiom · informal · business",
+   "zh": "親自下場、拿自己的錢承擔風險",
+   "def": "to have your own money or reputation at risk in a deal, not just advice",
+   "mn": "Broadcom 這塊晶片貼著一片自己的「皮」（skin），被推上賭桌棋盤格（game），旁邊還標著 $50B 的風險。自己的皮押在牌局上，就是親自承擔風險。",
+   "ex": "Investors trust the founder more because she has real skin in the game.",
+   "exZh": "投資人更信任這位創辦人，因為她自己也真金白銀投入其中。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一塊 Broadcom 晶片貼著繃帶，被推上棋盤格，標示 skin in the game\"><rect x=\"40\" y=\"70\" width=\"240\" height=\"100\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"120\" y1=\"70\" x2=\"120\" y2=\"170\" stroke=\"var(--line)\" stroke-width=\"2\"/><line x1=\"200\" y1=\"70\" x2=\"200\" y2=\"170\" stroke=\"var(--line)\" stroke-width=\"2\"/><line x1=\"40\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"var(--line)\" stroke-width=\"2\"/><line x1=\"40\" y1=\"138\" x2=\"280\" y2=\"138\" stroke=\"var(--line)\" stroke-width=\"2\"/><rect x=\"204\" y=\"108\" width=\"72\" height=\"26\" rx=\"4\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><text x=\"214\" y=\"126\" class=\"hand\">$50B</text><g class=\"d1214-chip\"><rect x=\"62\" y=\"22\" width=\"56\" height=\"44\" rx=\"5\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"74\" y1=\"14\" x2=\"74\" y2=\"22\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"90\" y1=\"14\" x2=\"90\" y2=\"22\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"106\" y1=\"14\" x2=\"106\" y2=\"22\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"80\" y=\"36\" width=\"32\" height=\"14\" rx=\"7\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" transform=\"rotate(-20 96 43)\"/><text x=\"68\" y=\"34\" class=\"svgl\" font-size=\"11\">AVGO</text></g><text x=\"40\" y=\"186\" class=\"svgl\" font-size=\"12\">all in!</text></svg>"
+  },
+  {
+   "term": "backstop",
+   "ipa": "/ˈbækˌstɑp/",
+   "pos": "noun/verb · business · finance",
+   "zh": "提供後盾、兜底保證",
+   "def": "to guarantee or protect something so that losses are covered if it fails",
+   "mn": "棒球場後方有張大球網（backstop），Anthropic 的 $63B 租賃就像那顆飛出去的球，Broadcom 在後面張網接住。球掉了有網接，就是有人兜底。",
+   "ex": "The government agreed to backstop the loans if the bank ran into trouble.",
+   "exZh": "政府同意在銀行出問題時為這些貸款兜底。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一顆寫著 chip 的球飛向後方的球網，被網子接住，標示 backstop\"><line x1=\"0\" y1=\"176\" x2=\"320\" y2=\"176\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"230\" y1=\"176\" x2=\"230\" y2=\"40\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"176\" x2=\"300\" y2=\"40\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"230\" y=\"40\" width=\"70\" height=\"90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"253\" y1=\"40\" x2=\"253\" y2=\"130\" stroke=\"var(--mute)\" stroke-width=\"2\"/><line x1=\"277\" y1=\"40\" x2=\"277\" y2=\"130\" stroke=\"var(--mute)\" stroke-width=\"2\"/><line x1=\"230\" y1=\"70\" x2=\"300\" y2=\"70\" stroke=\"var(--mute)\" stroke-width=\"2\"/><line x1=\"230\" y1=\"100\" x2=\"300\" y2=\"100\" stroke=\"var(--mute)\" stroke-width=\"2\"/><g class=\"d1214-ball\"><circle cx=\"70\" cy=\"90\" r=\"22\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"52\" y=\"95\" class=\"svgl\" font-size=\"13\">chip</text></g><text x=\"236\" y=\"30\" class=\"svgl\" font-size=\"13\">backstop</text><text x=\"30\" y=\"150\" class=\"hand\">$63B lease</text></svg>"
+  }
+ ],
+ "css": ".d1214-chip,.d1214-ball{transform-box:fill-box;transform-origin:center}\n.d1214-chip{animation:d1214-c 3.5s ease-in-out infinite}\n.d1214-ball{animation:d1214-b 3.2s ease-in infinite}\n@keyframes d1214-c{0%,15%{transform:translate(0,0)}60%,100%{transform:translate(150px,76px)}}\n@keyframes d1214-b{0%{transform:translateX(0)}55%,80%{transform:translateX(130px)}100%{transform:translateX(120px)}}\n@media (prefers-reduced-motion:reduce){.d1214-chip{transform:translate(150px,76px)}.d1214-ball{transform:translateX(130px)}}",
+ "quiz": [
+  {
+   "q": "Few employees worked harder than the owner, who had real ___ in the restaurant.",
+   "opts": [
+    "skin in the game",
+    "a chip on her shoulder",
+    "an axe to grind"
+   ],
+   "a": 0,
+   "why": "skin in the game 是自己真的有投入、有風險。a chip on one's shoulder 是心懷怨氣，an axe to grind 是有私心目的。"
+  },
+  {
+   "q": "The central bank promised to ___ the struggling lender if deposits fled.",
+   "opts": [
+    "sidestep",
+    "backstop",
+    "outsource"
+   ],
+   "a": 1,
+   "why": "backstop 是提供後盾、兜底。sidestep 是迴避，outsource 是外包，語意都不符。"
+  }
+ ]
+}
