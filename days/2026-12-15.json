@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-15",
+ "topic": "醫療與生技新創",
+ "title": "NeuraNova's FDA nod could pave the way for a bigger round",
+ "hook": "工地裡，一塊塊鋪路石被穩穩放好，一條新路從頭盔一路通向遠方。",
+ "bridge": "接著換個畫面：一輛小巴只有三個座位，門口卻擠滿了想上車的人。",
+ "src": {
+  "name": "Dealroom",
+  "url": "https://dealroom.co/news/178540-neuranova-raises-3-6m-after-fda-clears-its-brain-monitoring-helmet/"
+ },
+ "p": [
+  "Los Angeles company NeuraNova said on December 3 that its portable brain-monitoring helmet, called STEDI, has been cleared by the FDA through the 510(k) process. The helmet measures asymmetry in cranial fluid distribution. The company says the clearance could {0} for its next two products, a handheld triage device and a bedside neurosurgery platform.",
+  "NeuraNova also said its $3.6 million convertible note was {1}: it had aimed for $3 million and ended up 20% above target. Co-founder Shane Shahrestani said the company is moving from a technology story to a commercial growth story. It plans a larger priced equity round and expects to meet institutional investors at the J.P. Morgan Healthcare Conference in January 2027."
+ ],
+ "inText": [
+  "pave the way",
+  "oversubscribed"
+ ],
+ "words": [
+  {
+   "term": "pave the way",
+   "ipa": "/peɪv ðə weɪ/",
+   "pos": "idiom · business",
+   "zh": "為後續發展鋪路、創造條件",
+   "def": "to make it easier for something to happen or develop later",
+   "mn": "NeuraNova 的 STEDI 頭盔拿到 FDA 許可後，工人把一塊塊鋪路石（pave）從頭盔鋪向下一輪募資。路鋪好了，後面的事才走得通，就是為後續鋪路。",
+   "ex": "The merger will pave the way for the company to enter the Asian market.",
+   "exZh": "這次合併將為公司進軍亞洲市場鋪路。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"工人把一塊塊鋪路石從腦部監測頭盔鋪向一輪募資，標示 pave the way\"><line x1=\"0\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"20\" y=\"96\" width=\"62\" height=\"56\" rx=\"26\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"30\" y=\"118\" width=\"42\" height=\"12\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"30\" y=\"166\" class=\"svgl\" font-size=\"11\">STEDI</text><rect x=\"100\" y=\"140\" width=\"40\" height=\"14\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"146\" y=\"140\" width=\"40\" height=\"14\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"192\" y=\"140\" width=\"40\" height=\"14\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1215-tile\"><rect x=\"100\" y=\"60\" width=\"40\" height=\"14\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><rect x=\"246\" y=\"100\" width=\"56\" height=\"52\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"256\" y=\"132\" class=\"hand\">$3.6M</text><text x=\"96\" y=\"30\" class=\"svgl\" font-size=\"13\">FDA 510(k) cleared</text></svg>"
+  },
+  {
+   "term": "oversubscribed",
+   "ipa": "/ˌoʊvərsəbˈskraɪbd/",
+   "pos": "adjective · finance · business",
+   "zh": "超額認購、供不應求",
+   "def": "having more people wanting to take part or buy than there are places or shares available",
+   "mn": "NeuraNova 的募資像一輛只有三個座位（$3M）的小巴，卻有人擠著要上車（$3.6M）。訂的位子比座位多（over），就是超額認購。",
+   "ex": "The new concert tickets were oversubscribed within minutes.",
+   "exZh": "新的演唱會門票幾分鐘內就被超額搶購。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一輛只有三個座位的小巴被擠進更多乘客，標示 oversubscribed\"><rect x=\"40\" y=\"70\" width=\"240\" height=\"80\" rx=\"12\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"90\" cy=\"156\" r=\"14\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"230\" cy=\"156\" r=\"14\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"70\" y=\"92\" width=\"36\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><rect x=\"142\" y=\"92\" width=\"36\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><rect x=\"214\" y=\"92\" width=\"36\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><circle cx=\"88\" cy=\"108\" r=\"9\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"108\" r=\"9\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"232\" cy=\"108\" r=\"9\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1215-pax\"><circle cx=\"30\" cy=\"40\" r=\"10\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"50\" x2=\"30\" y2=\"68\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"50\" y=\"50\" class=\"svgl\" font-size=\"13\">$3M seats</text><text x=\"170\" y=\"50\" class=\"hand\">$3.6M wants in!</text></svg>"
+  }
+ ],
+ "css": ".d1215-tile,.d1215-pax{transform-box:fill-box;transform-origin:center}\n.d1215-tile{animation:d1215-t 3.4s ease-in-out infinite}\n.d1215-pax{animation:d1215-p 3s ease-in-out infinite}\n@keyframes d1215-t{0%{transform:translateY(0);opacity:1}35%,100%{transform:translateY(80px);opacity:1}}\n@keyframes d1215-p{0%,15%{transform:translate(0,0)}60%,100%{transform:translate(40px,40px)}}\n@media (prefers-reduced-motion:reduce){.d1215-tile{transform:translateY(80px)}.d1215-pax{transform:translate(40px,40px)}}",
+ "quiz": [
+  {
+   "q": "The early test results could ___ for a much larger clinical trial.",
+   "opts": [
+    "pave the way",
+    "burn the bridge",
+    "rock the boat"
+   ],
+   "a": 0,
+   "why": "pave the way 是為後續鋪路。burn the bridge 是斷絕後路，rock the boat 是搞亂現狀，都不符。"
+  },
+  {
+   "q": "Demand was so strong that the share sale was ___ twice over.",
+   "opts": [
+    "undercut",
+    "oversubscribed",
+    "outsourced"
+   ],
+   "a": 1,
+   "why": "oversubscribed 是認購超過供給。undercut 是削價競爭，outsourced 是外包，語意不符。"
+  }
+ ]
+}
