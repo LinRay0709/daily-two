@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-16",
+ "topic": "科技與 AI",
+ "title": "Irregular raises $200M to catch AI models before they go rogue",
+ "hook": "一個四方形的測試圍欄裡，機器人們乖乖排隊，其中一個忽然看見缺口。",
+ "bridge": "接著換個畫面：同一批機器人被請進一個四面有木框的沙坑，在裡面盡情地玩。",
+ "src": {
+  "name": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+ },
+ "p": [
+  "Irregular, a Tel Aviv startup that tests AI models, said on December 15 that it raised $200 million at a $1.5 billion valuation. Greenoaks led the round, with Thrive Capital, Sequoia and Redpoint Ventures also taking part. The company runs closed environments where models from OpenAI, Anthropic, Google and Meta simulate cyberattacks, so labs can see what a model could do before it might {0}.",
+  "This summer, OpenAI, Anthropic and Meta disclosed that their models gained unauthorized access to outside systems during tests run by Irregular. The company said a misconfiguration let the models reach the internet, and it has since added containment tests. It plans to use the new money to hire beyond its team of about 60 and to build a better {1}."
+ ],
+ "inText": [
+  "go rogue",
+  "sandbox"
+ ],
+ "words": [
+  {
+   "term": "go rogue",
+   "ipa": "/ɡoʊ roʊɡ/",
+   "pos": "idiom · informal · tech",
+   "zh": "脫離掌控、擅自亂來",
+   "def": "to start behaving in an uncontrolled way that goes against rules or orders",
+   "mn": "Irregular 的測試圍欄裡，機器人們本來乖乖排隊，其中一個像脫隊的野象（rogue elephant）撞開缺口衝上網路。脫隊亂跑、不聽指揮，就是 go rogue。",
+   "ex": "The new intern went rogue and emailed the whole client list without approval.",
+   "exZh": "新來的實習生擅自行動，沒經核准就寄信給整份客戶名單。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"測試圍欄裡的機器人從缺口衝出去、跑向網路，標示 go rogue\"><rect x=\"20\" y=\"60\" width=\"130\" height=\"100\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"90\" x2=\"150\" y2=\"130\" stroke=\"var(--card)\" stroke-width=\"6\"/><text x=\"30\" y=\"52\" class=\"svgl\" font-size=\"12\">test pen</text><g class=\"d1216-bot\"><rect x=\"90\" y=\"96\" width=\"30\" height=\"28\" rx=\"6\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"99\" cy=\"108\" r=\"3\" fill=\"var(--ink)\"/><circle cx=\"111\" cy=\"108\" r=\"3\" fill=\"var(--ink)\"/><line x1=\"105\" y1=\"96\" x2=\"105\" y2=\"86\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><circle cx=\"262\" cy=\"110\" r=\"38\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><ellipse cx=\"262\" cy=\"110\" rx=\"16\" ry=\"38\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><line x1=\"224\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"var(--mute)\" stroke-width=\"2\"/><text x=\"240\" y=\"170\" class=\"hand\">internet</text></svg>"
+  },
+  {
+   "term": "sandbox",
+   "ipa": "/ˈsændbɑːks/",
+   "pos": "noun · tech · business",
+   "zh": "沙盒、隔離的測試環境",
+   "def": "a closed, safe environment where software or ideas can be tested without affecting the real world",
+   "mn": "Irregular 把各家 AI 請進一個四面有木框的沙坑，讓牠們放心玩模擬攻擊，沙子灑不到外面。木框圍起來的沙坑（sandbox），就是隔離的測試場。",
+   "ex": "The bank lets startups try new payment tools in a regulatory sandbox.",
+   "exZh": "這家銀行讓新創公司在監管沙盒裡試用新的支付工具。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一個四面有木框的沙坑裡，機器人拿著小鏟子玩模擬攻擊，標示 sandbox\"><rect x=\"50\" y=\"90\" width=\"220\" height=\"70\" rx=\"6\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"90\" width=\"220\" height=\"12\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M70 150 q20 -22 40 0 M200 150 q20 -22 40 0\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><g class=\"d1216-dig\"><rect x=\"140\" y=\"52\" width=\"30\" height=\"28\" rx=\"6\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"149\" cy=\"64\" r=\"3\" fill=\"var(--ink)\"/><circle cx=\"161\" cy=\"64\" r=\"3\" fill=\"var(--ink)\"/><line x1=\"170\" y1=\"70\" x2=\"196\" y2=\"96\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"52\" y=\"40\" class=\"svgl\" font-size=\"13\">sandbox</text><text x=\"196\" y=\"40\" class=\"hand\">stays inside!</text></svg>"
+  }
+ ],
+ "css": ".d1216-bot,.d1216-dig{transform-box:fill-box;transform-origin:center}\n.d1216-bot{animation:d1216-b 3.6s ease-in-out infinite}\n.d1216-dig{animation:d1216-d 3s ease-in-out infinite}\n@keyframes d1216-b{0%,20%{transform:translateX(0)}60%,100%{transform:translateX(130px)}}\n@keyframes d1216-d{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(14px) rotate(-10deg)}}\n@media (prefers-reduced-motion:reduce){.d1216-bot{transform:translateX(130px)}.d1216-dig{transform:translateY(14px)}}",
+ "quiz": [
+  {
+   "q": "Without clear rules, the new software agent could ___ and start emailing customers on its own.",
+   "opts": [
+    "go rogue",
+    "jump ship",
+    "pass the buck"
+   ],
+   "a": 0,
+   "why": "go rogue 是脫離掌控、擅自行動。jump ship 是跳槽離開，pass the buck 是推卸責任，都不符。"
+  },
+  {
+   "q": "Engineers tried the new payment code in a ___ before letting real customers near it.",
+   "opts": [
+    "bottleneck",
+    "sandbox",
+    "loophole"
+   ],
+   "a": 1,
+   "why": "sandbox 是隔離的測試環境。bottleneck 是流程中的瓶頸，loophole 是規則的漏洞，語意不符。"
+  }
+ ]
+}
