@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-17",
+ "topic": "醫療與生技新創",
+ "title": "FDA approves GRAIL's blood test that casts a wide net for cancer",
+ "hook": "一個護士抽了一小管血，旁邊有人舉起一張大得誇張的漁網。",
+ "bridge": "接著換個畫面：醫院走廊的地板上，橫著一條幾乎看不見的細線。",
+ "src": {
+  "name": "U.S. Food and Drug Administration",
+  "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+ },
+ "p": [
+  "The US Food and Drug Administration said on December 15 that it approved Galleri, a blood test from the California company GRAIL. It is the first test that can {0}: from a single blood draw, it screens for multiple types of cancer in adults aged 50 and older who are not already being evaluated for cancer. Michelle Tarver of the FDA called the approval a landmark moment for cancer screening.",
+  "The evidence has limits. In a study of about 35,000 adults in the US and Canada, Galleri identified 35% of cancers over 12 months, with a 0.15% false-positive rate. The FDA stressed that a negative result does not rule out cancer. In that sense the test is a {1}: a signal only tells a clinician where to look next, and follow-up is still needed."
+ ],
+ "inText": [
+  "cast a wide net",
+  "tripwire"
+ ],
+ "words": [
+  {
+   "term": "cast a wide net",
+   "ipa": "/kæst ə waɪd nɛt/",
+   "pos": "idiom · informal · business",
+   "zh": "廣泛撒網、盡量涵蓋多種可能",
+   "def": "to search or try many different options so as not to miss anything",
+   "mn": "護士抽出一管血，漁夫把一張超大的網撒在這滴血上，一網撈起好幾條貼著不同癌症名字的魚。網撒得寬，一次就撈到很多種，就是 cast a wide net。",
+   "ex": "The recruiter cast a wide net and interviewed candidates from forty different schools.",
+   "exZh": "招募人員廣泛撒網，面試了來自四十所不同學校的應徵者。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一張大漁網罩住一滴血，網裡撈到好幾條不同癌症名稱的魚，標示 cast a wide net\"><path d=\"M40 150 q60 -30 120 0 q60 30 120 0\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><path d=\"M60 175 q50 -20 100 0 q50 20 100 0\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\"/><g class=\"d1217-net\"><ellipse cx=\"160\" cy=\"95\" rx=\"120\" ry=\"62\" fill=\"var(--card)\" fill-opacity=\"0.5\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M80 60 L240 130 M120 40 L200 150 M200 40 L120 150 M240 60 L80 130 M60 95 L260 95\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\"/></g><path d=\"M160 66 q-16 22 0 34 q16 -12 0 -34z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1217-fish\"><ellipse cx=\"96\" cy=\"108\" rx=\"16\" ry=\"9\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><path d=\"M112 108 l10 -7 v14z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><ellipse cx=\"226\" cy=\"84\" rx=\"16\" ry=\"9\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><path d=\"M242 84 l10 -7 v14z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><ellipse cx=\"206\" cy=\"124\" rx=\"16\" ry=\"9\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><path d=\"M222 124 l10 -7 v14z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2\"/></g><text x=\"22\" y=\"26\" class=\"svgl\" font-size=\"13\">one blood draw</text><text x=\"190\" y=\"26\" class=\"hand\">50+ cancers</text></svg>"
+  },
+  {
+   "term": "tripwire",
+   "ipa": "/ˈtrɪpwaɪər/",
+   "pos": "noun · business · tech",
+   "zh": "絆線、一觸即發的警報機制",
+   "def": "a hidden line or rule that sets off an alarm or action as soon as something touches it",
+   "mn": "醫院走廊地板上橫著一條細線，癌症訊號的小球一滾過去就絆到線，警鈴立刻亮起驚嘆號，叫醫生過來查。絆到就響的那條線，就是 tripwire。",
+   "ex": "The bank set a tripwire that freezes any account with an unusual transfer.",
+   "exZh": "銀行設了一道警戒線，只要帳戶出現異常轉帳就會自動凍結。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"走廊上橫著一條細線，癌症訊號小球一碰到就觸發警鈴亮起驚嘆號，標示 tripwire\"><rect x=\"20\" y=\"150\" width=\"280\" height=\"14\" rx=\"4\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"150\" y=\"90\" width=\"10\" height=\"60\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"200\" y=\"90\" width=\"10\" height=\"60\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"132\" x2=\"205\" y2=\"132\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1217-ball\"><circle cx=\"60\" cy=\"132\" r=\"14\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1217-bell\"><path d=\"M240 60 q0 -26 20 -26 q20 0 20 26 v10 h-40z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"260\" y1=\"46\" x2=\"260\" y2=\"60\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"260\" cy=\"64\" r=\"2\" fill=\"var(--ink)\"/></g><text x=\"30\" y=\"60\" class=\"svgl\" font-size=\"13\">tripwire</text><text x=\"30\" y=\"82\" class=\"hand\">signal = look here</text></svg>"
+  }
+ ],
+ "css": ".d1217-net,.d1217-fish,.d1217-bell,.d1217-ball{transform-box:fill-box;transform-origin:center}\n.d1217-net{animation:d1217-n 3.6s ease-in-out infinite}\n.d1217-fish{animation:d1217-f 3.6s ease-in-out infinite}\n.d1217-ball{animation:d1217-r 3.4s ease-in-out infinite}\n.d1217-bell{animation:d1217-b 3.4s ease-in-out infinite}\n@keyframes d1217-n{0%{transform:scale(.3);opacity:.5}50%,100%{transform:scale(1);opacity:1}}\n@keyframes d1217-f{0%,30%{opacity:0}60%,100%{opacity:1}}\n@keyframes d1217-r{0%,10%{transform:translateX(0)}50%,100%{transform:translateX(90px)}}\n@keyframes d1217-b{0%,45%{transform:rotate(0)}55%{transform:rotate(-14deg)}65%{transform:rotate(14deg)}75%{transform:rotate(-10deg)}85%,100%{transform:rotate(0)}}\n@media (prefers-reduced-motion:reduce){.d1217-net,.d1217-fish{animation:none;opacity:1;transform:none}.d1217-ball{animation:none;transform:translateX(90px)}.d1217-bell{animation:none}}",
+ "quiz": [
+  {
+   "q": "To find the best supplier, the company decided to ___ and invited bids from dozens of firms.",
+   "opts": [
+    "rock the boat",
+    "cast a wide net",
+    "hit the roof"
+   ],
+   "a": 1,
+   "why": "cast a wide net 是廣泛撒網、盡量涵蓋多種可能。rock the boat 是製造麻煩、打亂現況，hit the roof 是勃然大怒。"
+  },
+  {
+   "q": "The security system acts as a ___: the moment someone touches a locked file, it sends an alert.",
+   "opts": [
+    "tripwire",
+    "wildcard",
+    "benchmark"
+   ],
+   "a": 0,
+   "why": "tripwire 是一碰到就觸發警報的絆線。wildcard 是難以預料的變數，benchmark 是用來比較的基準。"
+  }
+ ]
+}
