@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-18",
+ "topic": "科技與 AI",
+ "title": "Nvidia puts the brakes on some China chip shipments",
+ "hook": "一輛卡車載著四箱晶片，正全速衝向一個寫著 China 的路口。",
+ "bridge": "接著換個畫面：一個人坐在車裡，頭先往前、又往後，被猛然甩了一下。",
+ "src": {
+  "name": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+ },
+ "p": [
+  "Reuters reported on December 15, citing two people familiar with the matter, that Nvidia has paused shipments of four AI chips to China, even though the chips meet US export rules. The sources said Nvidia also cancelled small December shipments of its new RTX Pro 5500. Nvidia had not commented, and the sources did not say why it decided to {0} the shipments, or for how long.",
+  "The pause is a case of {1} for a business that relied on lower-performance chips built to comply with US rules. In earlier Reuters reporting from October, ByteDance, Alibaba and Tencent had ordered more than three million RTX Pro 5500 cards, with a combined list price above $35 billion."
+ ],
+ "inText": [
+  "put the brakes on",
+  "whiplash"
+ ],
+ "words": [
+  {
+   "term": "put the brakes on",
+   "ipa": "/pʊt ðə breɪks ɑn/",
+   "pos": "idiom · informal · business",
+   "zh": "叫停、減緩、踩煞車",
+   "def": "to slow down or stop something that is moving ahead",
+   "mn": "一輛載著四箱晶片的卡車正衝向 China 路口，司機猛踩煞車，箱子往前一晃，卡車在停止標誌前剛好停住。踩下煞車讓車停下，就是 put the brakes on。",
+   "ex": "The city council put the brakes on the new tower until the safety review was done.",
+   "exZh": "市議會在安全審查完成前，叫停了這棟新大樓的建案。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"卡車載著四箱晶片衝向中國，司機猛踩煞車，卡車停在停止標誌前，標示 put the brakes on\"><line x1=\"10\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"20\" y1=\"168\" x2=\"300\" y2=\"168\" stroke=\"var(--line)\" stroke-width=\"2\"/><rect x=\"262\" y=\"60\" width=\"6\" height=\"90\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><circle cx=\"265\" cy=\"52\" r=\"20\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"265\" y=\"57\" text-anchor=\"middle\" class=\"svgl\" font-size=\"12\">STOP</text><text x=\"228\" y=\"30\" class=\"hand\">China</text><g class=\"d1218-truck\"><rect x=\"30\" y=\"92\" width=\"88\" height=\"46\" rx=\"4\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"118\" y=\"106\" width=\"36\" height=\"32\" rx=\"4\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"128\" y=\"112\" width=\"16\" height=\"12\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><g class=\"d1218-box\"><rect x=\"38\" y=\"70\" width=\"20\" height=\"22\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"62\" y=\"70\" width=\"20\" height=\"22\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"86\" y=\"70\" width=\"20\" height=\"22\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2\"/></g><circle cx=\"58\" cy=\"140\" r=\"12\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"136\" cy=\"140\" r=\"12\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"22\" y=\"26\" class=\"svgl\" font-size=\"13\">4 chip models</text></svg>"
+  },
+  {
+   "term": "whiplash",
+   "ipa": "/ˈwɪplæʃ/",
+   "pos": "noun · informal · business",
+   "zh": "急轉彎帶來的錯愕與衝擊",
+   "def": "a sudden, jarring reversal that leaves people disoriented",
+   "mn": "車子急煞又急起步，座椅上的人頭先往前再往後猛甩一下，一邊寫著 sell，一邊寫著 pause。方向變得太快，連脖子都跟不上，就是 whiplash。",
+   "ex": "Employees got whiplash when the company reversed its remote-work policy twice in a month.",
+   "exZh": "公司一個月內兩度推翻遠距工作政策，員工被搞得暈頭轉向。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"汽車座椅上的人頭被猛然前後甩動，一邊是 sell 一邊是 pause，標示 whiplash\"><rect x=\"20\" y=\"150\" width=\"280\" height=\"14\" rx=\"4\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"120\" y=\"96\" width=\"70\" height=\"54\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1218-head\"><line x1=\"155\" y1=\"96\" x2=\"155\" y2=\"66\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"155\" cy=\"50\" r=\"18\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"149\" cy=\"47\" r=\"2\" fill=\"var(--ink)\"/><circle cx=\"161\" cy=\"47\" r=\"2\" fill=\"var(--ink)\"/><path d=\"M148 58 q7 -5 14 0\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\"/></g><text x=\"28\" y=\"46\" class=\"svgl\" font-size=\"13\">sell</text><text x=\"236\" y=\"46\" class=\"svgl\" font-size=\"13\">pause</text><path d=\"M70 62 q-18 -4 -26 8\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><path d=\"M240 62 q18 -4 26 8\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><text x=\"120\" y=\"182\" class=\"hand\">whiplash</text></svg>"
+  }
+ ],
+ "css": ".d1218-truck,.d1218-box,.d1218-head{transform-box:fill-box}\n.d1218-truck{transform-origin:center;animation:d1218-t 3.6s ease-out infinite}\n.d1218-box{transform-origin:left bottom;animation:d1218-b 3.6s ease-out infinite}\n.d1218-head{transform-origin:50% 100%;animation:d1218-h 3.2s ease-in-out infinite}\n@keyframes d1218-t{0%{transform:translateX(-10px)}45%,100%{transform:translateX(60px)}}\n@keyframes d1218-b{0%,40%{transform:rotate(0)}50%{transform:rotate(-12deg) translateX(6px)}65%,100%{transform:rotate(0)}}\n@keyframes d1218-h{0%,100%{transform:rotate(-30deg)}50%{transform:rotate(30deg)}}\n@media (prefers-reduced-motion:reduce){.d1218-truck{animation:none;transform:translateX(60px)}.d1218-box{animation:none}.d1218-head{animation:none;transform:rotate(-20deg)}}",
+ "quiz": [
+  {
+   "q": "After the chemical leak, regulators moved to ___ new production at the plant.",
+   "opts": [
+    "take the bull by the horns",
+    "pass the buck",
+    "put the brakes on"
+   ],
+   "a": 2,
+   "why": "put the brakes on 是叫停、減緩。take the bull by the horns 是勇敢面對難題，pass the buck 是推卸責任。"
+  },
+  {
+   "q": "The sudden reversal gave customers ___.",
+   "opts": [
+    "whiplash",
+    "leverage",
+    "momentum"
+   ],
+   "a": 0,
+   "why": "whiplash 指急轉彎帶來的錯愕。leverage 是談判籌碼，momentum 是前進的動能。"
+  }
+ ]
+}
