@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-19",
+ "topic": "醫療與生技新創",
+ "title": "AstraZeneca to snap up Rhythm in a $10.1B deal",
+ "hook": "一隻機械夾爪伸進貨架，目標只有一盒：寫著 Rhythm 的藥。",
+ "bridge": "接著換個畫面：一杯苦咖啡，旁邊有人正拿著一顆方糖。",
+ "src": {
+  "name": "Pharmaphorum",
+  "url": "https://pharmaphorum.com/news/astrazenecas-rhythm-takeover-confirmed-101bn"
+ },
+ "p": [
+  "AstraZeneca said on December 15 that it will {0} Rhythm Pharmaceuticals for $128 per share in cash, an upfront price of about $10.1 billion. Rhythm's main product, Imcivree, is the first approved drug that targets the MC4R pathway, which helps regulate appetite. The business will sit inside Alexion, AstraZeneca's rare disease unit, and the deal is expected to close in the first half of 2027.",
+  "Shareholders also get a {1}: a contingent value right worth up to $14 per share, or about $1.1 billion, paid if certain regulatory milestones are met. The cash price is a 48 percent premium to Rhythm's share price before it began rising on deal expectations. AstraZeneca plans to fund the purchase with debt and bridge financing."
+ ],
+ "inText": [
+  "snap up",
+  "sweetener"
+ ],
+ "words": [
+  {
+   "term": "snap up",
+   "ipa": "/snæp ʌp/",
+   "pos": "phrasal verb · informal · business",
+   "zh": "搶購、迅速買下",
+   "def": "to buy or acquire something quickly, especially a good deal or something others want",
+   "mn": "貨架上排著幾盒藥，AstraZeneca 的機械夾爪啪地一聲夾走標著 Rhythm 的那一盒，別人來不及伸手。啪一聲夾起來帶走，就是 snap up。",
+   "ex": "Fans snapped up every ticket within ten minutes of the concert going on sale.",
+   "exZh": "演唱會開賣十分鐘內，粉絲就把票全搶光了。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"貨架上擺著幾個盒子，一隻機械夾爪猛然夾走標著 Rhythm 的那一盒，標示 snap up\"><line x1=\"10\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"30\" y=\"120\" width=\"260\" height=\"10\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"44\" y=\"84\" width=\"36\" height=\"36\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"92\" y=\"84\" width=\"36\" height=\"36\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"224\" y=\"84\" width=\"36\" height=\"36\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><g class=\"d1219-box\"><rect x=\"150\" y=\"84\" width=\"56\" height=\"36\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"178\" y=\"107\" text-anchor=\"middle\" class=\"svgl\" font-size=\"12\">Rhythm</text></g><g class=\"d1219-claw\"><line x1=\"178\" y1=\"0\" x2=\"178\" y2=\"56\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M158 56 h40 M158 56 v28 M198 56 v28\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"22\" y=\"30\" class=\"svgl\" font-size=\"13\">AstraZeneca</text><text x=\"22\" y=\"176\" class=\"hand\">snap up</text></svg>"
+  },
+  {
+   "term": "sweetener",
+   "ipa": "/ˈswiːtənɚ/",
+   "pos": "noun · informal · business",
+   "zh": "額外的誘因、附加好處",
+   "def": "an extra benefit added to a deal to make it more attractive",
+   "mn": "一杯寫著 $128 現金的苦咖啡，AstraZeneca 又丟進一顆寫著 +$14 的方糖。咖啡變好入口，股東更願意點頭，這顆糖就是 sweetener。",
+   "ex": "The landlord offered a free month of rent as a sweetener to sign the lease.",
+   "exZh": "房東以一個月免租當作誘因，請對方簽約。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一顆方糖掉進一杯標著 $128 現金的咖啡裡，方糖上寫著 +$14，標示 sweetener\"><line x1=\"10\" y1=\"160\" x2=\"310\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M110 100 h100 v40 q0 20 -20 20 h-60 q-20 0 -20 -20 z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M210 112 q26 0 26 18 q0 18 -26 18\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"112\" y=\"108\" width=\"96\" height=\"14\" fill=\"var(--bento)\"/><text x=\"160\" y=\"146\" text-anchor=\"middle\" class=\"svgl\" font-size=\"13\">$128 cash</text><g class=\"d1219-cube\"><rect x=\"140\" y=\"36\" width=\"40\" height=\"34\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"160\" y=\"59\" text-anchor=\"middle\" class=\"svgl\" font-size=\"14\">+$14</text></g><path d=\"M130 92 q10 -12 0 -22 M190 92 q10 -12 0 -22\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><text x=\"22\" y=\"30\" class=\"hand\">sweetener</text></svg>"
+  }
+ ],
+ "css": ".d1219-box,.d1219-claw,.d1219-cube{transform-box:fill-box}\n.d1219-box{animation:d1219-b 3.6s ease-in-out infinite}\n.d1219-claw{animation:d1219-c 3.6s ease-in-out infinite}\n.d1219-cube{animation:d1219-s 3.4s ease-in infinite}\n@keyframes d1219-b{0%,35%{transform:translateY(0)}60%,85%{transform:translateY(-50px)}100%{transform:translateY(0)}}\n@keyframes d1219-c{0%{transform:translateY(-30px)}35%{transform:translateY(0)}60%,85%{transform:translateY(-50px)}100%{transform:translateY(-30px)}}\n@keyframes d1219-s{0%{transform:translateY(-10px);opacity:0}30%{opacity:1}70%,100%{transform:translateY(46px);opacity:0}}\n@media (prefers-reduced-motion:reduce){.d1219-box{animation:none;transform:translateY(-30px)}.d1219-claw{animation:none;transform:translateY(-30px)}.d1219-cube{animation:none;opacity:1}}",
+ "quiz": [
+  {
+   "q": "The big retailer moved quickly to ___ the startup's best-selling product line.",
+   "opts": [
+    "snap up",
+    "cut back",
+    "sit out"
+   ],
+   "a": 0,
+   "why": "snap up 是迅速買下。cut back 是縮減，sit out 是袖手旁觀、不參與。"
+  },
+  {
+   "q": "To win over the board, the buyer added a cash bonus as a ___.",
+   "opts": [
+    "bottleneck",
+    "sweetener",
+    "loophole"
+   ],
+   "a": 1,
+   "why": "sweetener 是讓交易更吸引人的額外好處。bottleneck 是瓶頸，loophole 是法律漏洞。"
+  }
+ ]
+}
