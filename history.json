@@ -1,1 +1,282 @@
-[{"date": "2026-11-16", "topic": "科技與 AI", "terms": ["eat someone's lunch", "back-of-the-envelope"]}, {"date": "2026-11-17", "topic": "醫療與生技新創", "terms": ["cut the cord", "a shot in the arm"]}, {"date": "2026-11-18", "topic": "科技與 AI", "terms": ["sign off on", "dip a toe in the water"]}, {"date": "2026-11-19", "topic": "醫療與生技新創", "terms": ["double down on", "bankroll"]}, {"date": "2026-11-20", "topic": "科技與 AI", "terms": ["blow past", "windfall"]}, {"date": "2026-11-21", "topic": "醫療與生技新創", "terms": ["muscle in on", "incumbent"]}, {"date": "2026-11-22", "topic": "科技與 AI", "terms": ["take the wheel", "guardrail"]}, {"date": "2026-11-23", "topic": "醫療與生技新創", "terms": ["branch out", "foothold"]}, {"date": "2026-11-24", "topic": "科技與 AI", "terms": ["hedge one's bets", "lopsided"]}, {"date": "2026-11-25", "topic": "醫療與生技新創", "terms": ["back to square one", "rebuff"]}, {"date": "2026-11-26", "topic": "科技與 AI", "terms": ["pick up the slack", "slump"]}, {"date": "2026-11-27", "topic": "醫療與生技新創", "terms": ["pull the rug out from under", "stonewall"]}, {"date": "2026-11-28", "topic": "科技與 AI", "terms": ["hammer out", "moat"]}, {"date": "2026-11-29", "topic": "醫療與生技新創", "terms": ["back to the drawing board", "runway"]}, {"date": "2026-11-30", "topic": "科技與 AI", "terms": ["jump the gun", "uptake"]}, {"date": "2026-12-01", "topic": "醫療與生技新創", "terms": ["fall through the cracks", "triage"]}, {"date": "2026-12-02", "topic": "科技與 AI", "terms": ["put your money where your mouth is", "metered"]}, {"date": "2026-12-03", "topic": "醫療與生技新創", "terms": ["keep tabs on", "rollout"]}, {"date": "2026-12-04", "topic": "科技與 AI", "terms": ["in the hot seat", "fallout"]}, {"date": "2026-12-05", "topic": "醫療與生技新創", "terms": ["go toe-to-toe with", "upside"]}, {"date": "2026-12-06", "topic": "科技與 AI", "terms": ["call dibs on", "onshore"]}, {"date": "2026-12-07", "topic": "醫療與生技新創", "terms": ["buy time", "buffer"]}, {"date": "2026-12-08", "topic": "科技與 AI", "terms": ["put down roots", "ramp"]}, {"date": "2026-12-09", "topic": "醫療與生技新創", "terms": ["throw down the gauntlet", "underwrite"]}, {"date": "2026-12-10", "topic": "科技與 AI", "terms": ["get a leg up on", "offload"]}, {"date": "2026-12-11", "topic": "醫療與生技新創", "terms": ["throw one's weight behind", "pipeline"]}, {"date": "2026-12-12", "topic": "科技與 AI", "terms": ["pile into", "tout"]}, {"date": "2026-12-13", "topic": "醫療與生技新創", "terms": ["nip in the bud", "moonshot"]}, {"date": "2026-12-14", "topic": "科技與 AI", "terms": ["skin in the game", "backstop"]}, {"date": "2026-12-15", "topic": "醫療與生技新創", "terms": ["pave the way", "oversubscribed"]}, {"date": "2026-12-16", "topic": "科技與 AI", "terms": ["go rogue", "sandbox"]}, {"date": "2026-12-17", "topic": "醫療與生技新創", "terms": ["cast a wide net", "tripwire"]}, {"date": "2026-12-18", "topic": "科技與 AI", "terms": ["put the brakes on", "whiplash"]}, {"date": "2026-12-19", "topic": "醫療與生技新創", "terms": ["snap up", "sweetener"]}]
+[
+ {
+  "date": "2026-11-16",
+  "topic": "科技與 AI",
+  "terms": [
+   "eat someone's lunch",
+   "back-of-the-envelope"
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "cut the cord",
+   "a shot in the arm"
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "topic": "科技與 AI",
+  "terms": [
+   "sign off on",
+   "dip a toe in the water"
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "double down on",
+   "bankroll"
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "topic": "科技與 AI",
+  "terms": [
+   "blow past",
+   "windfall"
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "muscle in on",
+   "incumbent"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "topic": "科技與 AI",
+  "terms": [
+   "take the wheel",
+   "guardrail"
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "branch out",
+   "foothold"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "topic": "科技與 AI",
+  "terms": [
+   "hedge one's bets",
+   "lopsided"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "back to square one",
+   "rebuff"
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "topic": "科技與 AI",
+  "terms": [
+   "pick up the slack",
+   "slump"
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "pull the rug out from under",
+   "stonewall"
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "科技與 AI",
+  "terms": [
+   "hammer out",
+   "moat"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "back to the drawing board",
+   "runway"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "科技與 AI",
+  "terms": [
+   "jump the gun",
+   "uptake"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "fall through the cracks",
+   "triage"
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "科技與 AI",
+  "terms": [
+   "put your money where your mouth is",
+   "metered"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "keep tabs on",
+   "rollout"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "科技與 AI",
+  "terms": [
+   "in the hot seat",
+   "fallout"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "go toe-to-toe with",
+   "upside"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "科技與 AI",
+  "terms": [
+   "call dibs on",
+   "onshore"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "buy time",
+   "buffer"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "科技與 AI",
+  "terms": [
+   "put down roots",
+   "ramp"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "throw down the gauntlet",
+   "underwrite"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "科技與 AI",
+  "terms": [
+   "get a leg up on",
+   "offload"
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "throw one's weight behind",
+   "pipeline"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "科技與 AI",
+  "terms": [
+   "pile into",
+   "tout"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "nip in the bud",
+   "moonshot"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "科技與 AI",
+  "terms": [
+   "skin in the game",
+   "backstop"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "pave the way",
+   "oversubscribed"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "科技與 AI",
+  "terms": [
+   "go rogue",
+   "sandbox"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "cast a wide net",
+   "tripwire"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "科技與 AI",
+  "terms": [
+   "put the brakes on",
+   "whiplash"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "醫療與生技新創",
+  "terms": [
+   "snap up",
+   "sweetener"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "topic": "科技與 AI",
+  "terms": [
+   "gum up the works",
+   "second-guess"
+  ]
+ }
+]

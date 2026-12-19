@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-20",
+ "topic": "科技與 AI",
+ "title": "FAA's AI rollout is gumming up the works, a controller says",
+ "hook": "空管塔台裡，兩個大齒輪原本轉得好好的。",
+ "bridge": "接著換成一位管制員，盯著螢幕上 AI 的建議，眉頭越皺越緊。",
+ "src": {
+  "name": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+ },
+ "p": [
+  "An FAA air traffic controller says the agency's rushed rollout of an AI tool called SMART is {0} in the field. Michael Rejent made the claim in a whistleblower disclosure to Congress, which NPR reported on December 18. His lawyers wrote that the system was \"hastily implemented,\" causing \"greater confusion and additional work\" for controllers.",
+  "The disclosure describes several incidents this fall in which SMART's recommendations contradicted those of local experts. Rejent's lawyers did not dispute that the tool could be \"potentially beneficial.\" But the filing leaves controllers deciding whether to {1} the software or trust their own training."
+ ],
+ "inText": [
+  "gumming up the works",
+  "second-guess"
+ ],
+ "words": [
+  {
+   "term": "gum up the works",
+   "ipa": "/ɡʌm ʌp ðə wɝːks/",
+   "pos": "idiom · informal · business",
+   "zh": "把事情搞砸、使運作卡住",
+   "def": "to cause a process or system to stop running smoothly",
+   "mn": "空管塔台的兩個大齒輪原本順順轉，AI 突然吐出一坨黃色口香糖，黏在齒輪中間，整台機器卡住不動。口香糖黏住機器，就是 gum up the works。",
+   "ex": "One missing signature gummed up the works and delayed the whole project by a week.",
+   "exZh": "少了一個簽名就把流程卡住，整個專案延後了一週。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"兩個齒輪之間卡著一坨黃色口香糖，齒輪卡住轉不動，標示 gum up the works\"><line x1=\"10\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1220-g1\"><circle cx=\"110\" cy=\"100\" r=\"40\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"110\" cy=\"100\" r=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M110 52 v-10 M110 148 v10 M62 100 h-10 M158 100 h10 M76 66 l-7 -7 M144 134 l7 7 M144 66 l7 -7 M76 134 l-7 7\" stroke=\"var(--ink)\" stroke-width=\"4\" fill=\"none\"/></g><g class=\"d1220-g2\"><circle cx=\"205\" cy=\"100\" r=\"40\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"205\" cy=\"100\" r=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M205 52 v-10 M205 148 v10 M157 100 h-10 M253 100 h10 M171 66 l-7 -7 M239 134 l7 7 M239 66 l7 -7 M171 134 l-7 7\" stroke=\"var(--mute)\" stroke-width=\"4\" fill=\"none\"/></g><g class=\"d1220-gum\"><ellipse cx=\"158\" cy=\"100\" rx=\"16\" ry=\"22\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"158\" y=\"105\" text-anchor=\"middle\" class=\"svgl\" font-size=\"11\">AI</text></g><text x=\"22\" y=\"26\" class=\"hand\">gum up the works</text><text x=\"22\" y=\"182\" class=\"svgl\" font-size=\"12\">SMART</text></svg>"
+  },
+  {
+   "term": "second-guess",
+   "ipa": "/ˈsɛkəndɡɛs/",
+   "pos": "verb · informal · everyday",
+   "zh": "事後質疑、反覆懷疑",
+   "def": "to doubt or question a decision, often after it has been made",
+   "mn": "管制員盯著螢幕上 SMART 說「爬升到 30」，頭上冒出一個又一個問號，心想：這個建議真的對嗎？每個建議都再猜一次，就是 second-guess。",
+   "ex": "Stop second-guessing yourself; your first answer was right.",
+   "exZh": "別再懷疑自己了，你的第一個答案是對的。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一位管制員看著螢幕上 SMART 的建議，頭上冒出問號，反覆懷疑建議，標示 second-guess\"><line x1=\"10\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"170\" y=\"70\" width=\"120\" height=\"80\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"230\" y=\"98\" text-anchor=\"middle\" class=\"svgl\" font-size=\"13\">SMART</text><text x=\"230\" y=\"124\" text-anchor=\"middle\" class=\"hand\">climb to 30</text><circle cx=\"80\" cy=\"82\" r=\"22\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"56\" y=\"106\" width=\"48\" height=\"50\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"104\" y1=\"126\" x2=\"166\" y2=\"116\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/><g class=\"d1220-q\"><circle cx=\"100\" cy=\"36\" r=\"16\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"100\" y=\"43\" text-anchor=\"middle\" class=\"svgl\" font-size=\"20\">?</text></g><g class=\"d1220-q2\"><circle cx=\"132\" cy=\"22\" r=\"10\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"132\" y=\"27\" text-anchor=\"middle\" class=\"svgl\" font-size=\"13\">?</text></g><text x=\"22\" y=\"182\" class=\"hand\">second-guess</text></svg>"
+  }
+ ],
+ "css": ".d1220-g1,.d1220-g2,.d1220-gum,.d1220-q,.d1220-q2{transform-box:fill-box;transform-origin:center}\n.d1220-g1{animation:d1220-a 3.2s ease-in-out infinite}\n.d1220-g2{animation:d1220-b 3.2s ease-in-out infinite}\n.d1220-gum{animation:d1220-c 3.2s ease-in-out infinite}\n.d1220-q{animation:d1220-d 3s ease-in-out infinite}\n.d1220-q2{animation:d1220-d 3s ease-in-out .6s infinite}\n@keyframes d1220-a{0%{transform:rotate(0)}40%,100%{transform:rotate(14deg)}}\n@keyframes d1220-b{0%{transform:rotate(0)}40%,100%{transform:rotate(-14deg)}}\n@keyframes d1220-c{0%,30%{transform:scale(.6);opacity:0}50%,100%{transform:scale(1);opacity:1}}\n@keyframes d1220-d{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-6px) rotate(8deg)}}\n@media (prefers-reduced-motion:reduce){.d1220-g1,.d1220-g2,.d1220-q,.d1220-q2{animation:none}.d1220-gum{animation:none;opacity:1}}",
+ "quiz": [
+  {
+   "q": "The last-minute policy change really ___ for the whole sales team.",
+   "opts": [
+    "gummed up the works",
+    "broke the ice",
+    "raised the bar"
+   ],
+   "a": 0,
+   "why": "gum up the works 是讓運作卡住。break the ice 是打破僵局，raise the bar 是提高標準。"
+  },
+  {
+   "q": "Fans love to ___ the coach after every loss.",
+   "opts": [
+    "outsource",
+    "second-guess",
+    "rubber-stamp"
+   ],
+   "a": 1,
+   "why": "second-guess 是事後質疑。outsource 是外包，rubber-stamp 是不加審查就蓋章通過。"
+  }
+ ]
+}
