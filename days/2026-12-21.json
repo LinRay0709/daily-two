@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-21",
+ "topic": "醫療與生技新創",
+ "title": "Heart valve startup's leaflets come up short; $77M to bolster fix",
+ "hook": "心臟裡有一道小門，兩片門板本該剛好合上。",
+ "bridge": "這次有人拿來一個長長的抱枕，墊在短的那片門板下面。",
+ "src": {
+  "name": "MedTech Dive",
+  "url": "https://www.medtechdive.com/news/nyra-medical-raises-77m-to-develop-mitral-valve-repair-device/886278/"
+ },
+ "p": [
+  "Nyra Medical said on December 18 that it raised $77 million in a Series B round, co-led by Norwest and Arboretum Ventures, MedTech Dive reported. Existing investors, including Medtronic, also took part. The startup targets functional mitral regurgitation, a condition in which the valve's leaflets can {0} and leave a gap that lets blood leak backward.",
+  "Nyra's investigational Carlen system takes a different route from devices like MitraClip and Pascal, which join the two leaflets together. Carlen instead adds length and thickness to a single leaflet. The company says the money will {1} its ENHANCE feasibility study in the U.S. and Brazil, and fund the work needed for the next phase of development."
+ ],
+ "inText": [
+  "come up short",
+  "bolster"
+ ],
+ "words": [
+  {
+   "term": "come up short",
+   "ipa": "/kʌm ʌp ʃɔrt/",
+   "pos": "idiom · informal · everyday",
+   "zh": "未達標、不夠用",
+   "def": "to fail to reach the amount, level or standard that was needed",
+   "mn": "心臟瓣膜有兩片門板，右邊那片太短，搆不到左邊，中間留下一道縫，血一滴一滴漏出去。門板長度不夠，就是 come up short。",
+   "ex": "Our first offer came up short, so the seller walked away.",
+   "exZh": "我們的第一次出價不夠，賣家就走人了。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"心臟瓣膜的兩片瓣葉，右邊那片太短，中間留下縫隙，血液滴漏，標示 come up short\"><line x1=\"10\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"40\" y=\"30\" width=\"30\" height=\"120\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"250\" y=\"30\" width=\"30\" height=\"120\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M70 60 L150 110\" stroke=\"var(--ink)\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"d1221-short\"><path d=\"M250 60 L205 83\" stroke=\"var(--ink)\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/></g><rect x=\"152\" y=\"86\" width=\"44\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/><text x=\"174\" y=\"78\" text-anchor=\"middle\" class=\"hand\">gap</text><g class=\"d1221-drop\"><path d=\"M174 128 q-8 14 0 18 q8 -4 0 -18z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"22\" y=\"22\" class=\"hand\">come up short</text><text x=\"22\" y=\"182\" class=\"svgl\" font-size=\"12\">LEAFLET</text></svg>"
+  },
+  {
+   "term": "bolster",
+   "ipa": "/ˈboʊlstɚ/",
+   "pos": "verb · business",
+   "zh": "加強、撐起、補強",
+   "def": "to support something and make it stronger",
+   "mn": "Carlen 像一個長長的 bolster 抱枕，塞到太短的那片門板下面，把它墊長、墊厚，縫就補上了。抱枕撐住東西，就是 bolster。",
+   "ex": "The company hired ten engineers to bolster its security team.",
+   "exZh": "公司雇了十位工程師來加強資安團隊。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一個長長的抱枕墊在太短的瓣葉下，把瓣葉撐長補上縫隙，標示 bolster\"><line x1=\"10\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"40\" y=\"30\" width=\"30\" height=\"120\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"250\" y=\"30\" width=\"30\" height=\"120\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M70 60 L150 110\" stroke=\"var(--ink)\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M250 60 L205 83\" stroke=\"var(--ink)\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"d1221-pil\"><rect x=\"150\" y=\"76\" width=\"92\" height=\"22\" rx=\"11\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" transform=\"rotate(-8 196 87)\"/><circle cx=\"150\" cy=\"86\" r=\"3\" fill=\"var(--ink)\"/><circle cx=\"242\" cy=\"78\" r=\"3\" fill=\"var(--ink)\"/></g><text x=\"196\" y=\"126\" text-anchor=\"middle\" class=\"svgl\" font-size=\"12\">CARLEN</text><text x=\"22\" y=\"22\" class=\"hand\">bolster</text><text x=\"22\" y=\"182\" class=\"svgl\" font-size=\"12\">+ length</text></svg>"
+  }
+ ],
+ "css": ".d1221-short,.d1221-drop,.d1221-pil{transform-box:fill-box;transform-origin:center}\n.d1221-short{animation:d1221-a 3.4s ease-in-out infinite}\n.d1221-drop{animation:d1221-b 3.4s ease-in infinite}\n.d1221-pil{animation:d1221-c 3.4s ease-in-out infinite}\n@keyframes d1221-a{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}\n@keyframes d1221-b{0%{transform:translateY(-6px);opacity:0}30%{opacity:1}100%{transform:translateY(22px);opacity:0}}\n@keyframes d1221-c{0%,20%{transform:translateX(30px);opacity:0}50%,100%{transform:translateX(0);opacity:1}}\n@media (prefers-reduced-motion:reduce){.d1221-short,.d1221-drop,.d1221-pil{animation:none;opacity:1}}",
+ "quiz": [
+  {
+   "q": "Next to the rival's offer, our bid ___.",
+   "opts": [
+    "comes to light",
+    "comes undone",
+    "comes up short"
+   ],
+   "a": 2,
+   "why": "come up short 是不夠、未達標。come to light 是被揭露，come undone 是鬆開或崩潰。"
+  },
+  {
+   "q": "The coach hired two assistants to ___ the team's weak defense.",
+   "opts": [
+    "bolster",
+    "belittle",
+    "bypass"
+   ],
+   "a": 0,
+   "why": "bolster 是加強、撐起。belittle 是貶低，bypass 是繞過。"
+  }
+ ]
+}
