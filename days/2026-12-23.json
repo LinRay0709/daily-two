@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-23",
+ "topic": "醫療與生技新創",
+ "title": "Gilead throws its hat in the ring with a new CAR-T approval",
+ "hook": "擂台上已經站著一位重量級選手，大家都在等下一個人上場。",
+ "bridge": "戲院門口的人龍繞了整條街，因為那部片實在太賣座。",
+ "src": {
+  "name": "STAT",
+  "url": "https://statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company"
+ },
+ "p": [
+  "The FDA approved Gilead Sciences' CAR-T cell therapy for multiple myeloma on Dec. 22, STAT reported, a day before the agency's scheduled decision date. With the approval, Gilead has {0}, and STAT says the move sets up a contest with Carvykti, the established therapy from Johnson & Johnson and Legend Biotech.",
+  "Gilead agreed in February to buy Arcellx, the company behind the therapy, in a deal that put the equity value at about $7.8 billion, according to Gilead. STAT calls Carvykti a {1} cell therapy, so the newcomer now has to compete with a product that is already a big seller."
+ ],
+ "inText": [
+  "thrown its hat in the ring",
+  "blockbuster"
+ ],
+ "words": [
+  {
+   "term": "throw one's hat in the ring",
+   "ipa": "/θroʊ wʌnz hæt ɪn ðə rɪŋ/",
+   "pos": "idiom · informal · business",
+   "zh": "正式加入競爭、宣布參戰",
+   "def": "to announce that you will compete for something, such as a job, a race or a market",
+   "mn": "拳擊擂台上已經站著 Carvykti，Gilead 把一頂帽子「咻」地丟進擂台，宣告我也要打。帽子落在擂台上，就是 throw one's hat in the ring。",
+   "ex": "Three more candidates threw their hats in the ring before the deadline.",
+   "exZh": "截止日前又有三位候選人宣布參選。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"拳擊擂台上站著一位對手，Gilead 把帽子丟進擂台，標示 throw one's hat in the ring\"><line x1=\"10\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"40\" y=\"120\" width=\"240\" height=\"45\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"120\" x2=\"50\" y2=\"55\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"120\" x2=\"270\" y2=\"55\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"70\" x2=\"270\" y2=\"70\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"95\" x2=\"270\" y2=\"95\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"225\" cy=\"80\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"225\" y1=\"93\" x2=\"225\" y2=\"120\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"225\" y=\"150\" text-anchor=\"middle\" class=\"svgl\" font-size=\"11\">Carvykti</text><g class=\"d1223-hat\"><path d=\"M110 40 h40 l-6 -22 h-28 z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"102\" y1=\"40\" x2=\"158\" y2=\"40\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"105\" y=\"150\" text-anchor=\"middle\" class=\"svgl\" font-size=\"11\">Gilead</text><text x=\"14\" y=\"22\" class=\"hand\">hat in the ring</text></svg>"
+  },
+  {
+   "term": "blockbuster",
+   "ipa": "/ˈblɑkˌbʌstər/",
+   "pos": "noun · adjective · business",
+   "zh": "極為賣座的電影、藥品或產品",
+   "def": "a hugely successful movie, drug or product, often one earning over a billion dollars",
+   "mn": "Carvykti 的海報貼在戲院門口，排隊人潮多到繞了整個街區（block）。隊伍長到把街區擠爆（bust），就是 blockbuster。",
+   "ex": "The studio is betting on a summer blockbuster to save its year.",
+   "exZh": "片廠押寶一部夏季賣座大片來拯救全年業績。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"電影院門口的排隊人龍繞過整個街區，海報寫著 CAR-T，標示 blockbuster\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"90\" y=\"25\" width=\"140\" height=\"115\" rx=\"6\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"110\" y=\"40\" width=\"100\" height=\"45\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"160\" y=\"70\" text-anchor=\"middle\" class=\"svgl\" font-size=\"16\">CAR-T</text><rect x=\"140\" y=\"100\" width=\"40\" height=\"40\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1223-q\" style=\"animation-delay:0.0s\"><circle cx=\"60\" cy=\"150\" r=\"9\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"159\" x2=\"60\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1223-q\" style=\"animation-delay:0.3s\"><circle cx=\"94\" cy=\"150\" r=\"9\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"94\" y1=\"159\" x2=\"94\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1223-q\" style=\"animation-delay:0.6s\"><circle cx=\"128\" cy=\"150\" r=\"9\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"128\" y1=\"159\" x2=\"128\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1223-q\" style=\"animation-delay:0.8999999999999999s\"><circle cx=\"162\" cy=\"150\" r=\"9\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"162\" y1=\"159\" x2=\"162\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1223-q\" style=\"animation-delay:1.2s\"><circle cx=\"196\" cy=\"150\" r=\"9\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"196\" y1=\"159\" x2=\"196\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1223-q\" style=\"animation-delay:1.5s\"><circle cx=\"230\" cy=\"150\" r=\"9\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"230\" y1=\"159\" x2=\"230\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1223-q\" style=\"animation-delay:1.7999999999999998s\"><circle cx=\"264\" cy=\"150\" r=\"9\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"264\" y1=\"159\" x2=\"264\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"14\" y=\"22\" class=\"hand\">blockbuster</text></svg>"
+  }
+ ],
+ "css": ".d1223-hat,.d1223-q{transform-box:fill-box;transform-origin:center}\n.d1223-hat{animation:d1223-a 3.6s ease-in infinite}\n.d1223-q{animation:d1223-b 3.2s ease-in-out infinite}\n@keyframes d1223-a{0%,10%{transform:translate(-30px,-10px) rotate(-25deg);opacity:0}30%{opacity:1}75%,100%{transform:translate(70px,95px) rotate(10deg);opacity:1}}\n@keyframes d1223-b{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}}\n@media (prefers-reduced-motion:reduce){.d1223-hat,.d1223-q{animation:none;opacity:1}.d1223-hat{transform:translate(70px,95px) rotate(10deg)}}",
+ "quiz": [
+  {
+   "q": "After months of rumors, the senator finally ___ for governor.",
+   "opts": [
+    "threw her hat in the ring",
+    "passed the buck",
+    "jumped ship"
+   ],
+   "a": 0,
+   "why": "throw one's hat in the ring 是正式宣布參選或參戰。pass the buck 是推卸責任，jump ship 是中途棄船離開。"
+  },
+  {
+   "q": "Her cholesterol pill became a ___, earning more than a billion dollars a year.",
+   "opts": [
+    "wallflower",
+    "blockbuster",
+    "sideshow"
+   ],
+   "a": 1,
+   "why": "blockbuster 指極度賣座的藥或電影。wallflower 是不愛社交的人，sideshow 是主秀旁的小插曲。"
+  }
+ ]
+}
