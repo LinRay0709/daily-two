@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-24",
+ "topic": "科技與 AI",
+ "title": "Friend's $999-a-month pendant plan may cause sticker shock",
+ "hook": "一條小小的項鍊墜飾，掛著一張大得嚇人的價格貼紙。",
+ "bridge": "籃球員一隻腳牢牢釘在地上，另一隻腳整個轉向新的籃框。",
+ "src": {
+  "name": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+ },
+ "p": [
+  "Friend, the AI pendant startup founded by Avi Schiffmann, now sells a $999-a-month plan that bundles its necklace with software, TechCrunch reported on Dec. 22. Buyers may well get {0}: the plan works out to nearly $12,000 a year. Schiffmann told TechCrunch that inference costs for an active user run $500 to $900 a month, and said that doing friendship right costs a lot.",
+  "The company is also {1} from pure companionship toward an AI agent that can browse the web and make purchases. TechCrunch says the pendant never found mainstream traction. Friend has about 5,000 users in total, and only a couple hundred of them own a pendant. The new model has a 40-hour battery."
+ ],
+ "inText": [
+  "sticker shock",
+  "pivoting"
+ ],
+ "words": [
+  {
+   "term": "sticker shock",
+   "ipa": "/ˈstɪkər ʃɑk/",
+   "pos": "noun · informal · everyday",
+   "zh": "看到價格的震驚",
+   "def": "the surprise and dismay you feel when you see how high a price is",
+   "mn": "Friend 的項鍊墜飾上貼著 $999/mo 的黃色貼紙（sticker），客人一看，像被電到頭髮豎起（shock）。看到貼紙被電到，就是 sticker shock。",
+   "ex": "Shoppers got sticker shock when they saw what a new car costs.",
+   "exZh": "購物者看到新車的價格時嚇了一大跳。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一條項鍊墜飾掛著 $999/mo 的價格貼紙，旁邊的人被電到頭髮豎起，標示 sticker shock\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M70 20 Q120 110 170 20\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"120\" cy=\"100\" r=\"22\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1224-tag\"><rect x=\"92\" y=\"118\" width=\"86\" height=\"30\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"135\" y=\"138\" text-anchor=\"middle\" class=\"svgl\" font-size=\"14\">$999/mo</text></g><circle cx=\"240\" cy=\"110\" r=\"20\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"240\" y1=\"130\" x2=\"240\" y2=\"165\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"233\" cy=\"106\" r=\"2.5\" fill=\"var(--ink)\"/><circle cx=\"247\" cy=\"106\" r=\"2.5\" fill=\"var(--ink)\"/><ellipse cx=\"240\" cy=\"119\" rx=\"4\" ry=\"5\" fill=\"var(--ink)\"/><g class=\"d1224-zap\"><path d=\"M215 70 l10 -12 l-6 0 l10 -14 M240 70 l0 -16 M265 70 l-10 -12 l6 0 l-10 -14\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"14\" y=\"22\" class=\"hand\">sticker shock</text></svg>"
+  },
+  {
+   "term": "pivot",
+   "ipa": "/ˈpɪvət/",
+   "pos": "verb · business",
+   "zh": "轉換方向、轉型",
+   "def": "to change your strategy or business direction while keeping some part of what you already have",
+   "mn": "籃球員一隻腳釘在地上不動（pivot 腳），另一隻腳轉向 Agent 那個新籃框。Friend 守著原有的產品，身體轉向新方向，就是 pivot。",
+   "ex": "The startup pivoted from selling software to selling hardware.",
+   "exZh": "這家新創從賣軟體轉向賣硬體。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"籃球員一隻腳釘在地上當軸心，另一隻腳轉向 Agent 籃框，標示 pivot\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"110\" cy=\"160\" r=\"8\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1224-sw\"><line x1=\"110\" y1=\"160\" x2=\"190\" y2=\"160\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"195\" cy=\"160\" r=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"190\" y=\"148\" text-anchor=\"middle\" class=\"svgl\" font-size=\"11\">Friend</text></g><line x1=\"110\" y1=\"152\" x2=\"110\" y2=\"100\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"110\" cy=\"88\" r=\"14\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"110\" y1=\"115\" x2=\"140\" y2=\"95\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"148\" cy=\"88\" r=\"9\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"50\" x2=\"270\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"248\" y=\"40\" width=\"44\" height=\"30\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><ellipse cx=\"270\" cy=\"75\" rx=\"16\" ry=\"5\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"270\" y=\"30\" text-anchor=\"middle\" class=\"svgl\" font-size=\"12\">Agent</text><text x=\"14\" y=\"22\" class=\"hand\">pivot</text></svg>"
+  }
+ ],
+ "css": ".d1224-tag,.d1224-zap,.d1224-sw{transform-box:fill-box}\n.d1224-tag{transform-origin:center top;animation:d1224-a 3.4s ease-in-out infinite}\n.d1224-zap{transform-origin:center bottom;animation:d1224-b 3.4s ease-in-out infinite}\n.d1224-sw{transform-origin:left center;animation:d1224-c 3.6s ease-in-out infinite}\n@keyframes d1224-a{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}\n@keyframes d1224-b{0%,40%{opacity:0;transform:scale(.7)}55%,85%{opacity:1;transform:scale(1.1)}100%{opacity:0}}\n@keyframes d1224-c{0%,15%{transform:rotate(0)}60%,100%{transform:rotate(-70deg)}}\n@media (prefers-reduced-motion:reduce){.d1224-tag,.d1224-zap,.d1224-sw{animation:none}.d1224-zap{opacity:1}.d1224-sw{transform:rotate(-35deg)}}",
+ "quiz": [
+  {
+   "q": "Parents got ___ when they saw the price of the school trip.",
+   "opts": [
+    "cold feet",
+    "sticker shock",
+    "a rain check"
+   ],
+   "a": 1,
+   "why": "sticker shock 是看到價格時的震驚。cold feet 是臨陣膽怯，rain check 是改天再約。"
+  },
+  {
+   "q": "After sales of its paper maps collapsed, the company ___ to digital navigation.",
+   "opts": [
+    "capitulated",
+    "retaliated",
+    "pivoted"
+   ],
+   "a": 2,
+   "why": "pivot 是轉換事業方向。capitulate 是投降，retaliate 是報復。"
+  }
+ ]
+}
