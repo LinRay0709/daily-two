@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-26",
+ "topic": "科技與 AI",
+ "title": "Nintendo will call the shots at longtime partner PUX",
+ "hook": "一個拿著擴音器的人，對旁邊的小箱子大聲下指令。",
+ "bridge": "一隻大手，正把小小的箱子蓋好被子。",
+ "src": {
+  "name": "IG News",
+  "url": "https://news.instant-gaming.com/en/articles/23754-nintendo-announces-acquisition-of-software-company-pux-corporation"
+ },
+ "p": [
+  "Nintendo said it will buy a 70% stake in PUX, a Japanese company focused on AI-based image analysis, for 210 million yen, IG News reported on Dec. 24. The two have worked together since 2013, and Nintendo had already raised its share to 49.22% in 2023. With the larger stake, Nintendo will now {0} at the partner that has long helped test its game systems and software.",
+  "Panasonic Holdings will keep the remaining 30%, and the deal is scheduled to close on April 1, 2027. At about 1.2 million euros, it is a small {1} rather than a blockbuster takeover. The article says players should not notice any change."
+ ],
+ "inText": [
+  "call the shots",
+  "tuck-in"
+ ],
+ "words": [
+  {
+   "term": "call the shots",
+   "ipa": "/kɔl ðə ʃɑts/",
+   "pos": "idiom · informal · business",
+   "zh": "當家作主、說了算",
+   "def": "to be the person who makes the important decisions",
+   "mn": "任天堂手握 70% 股份，拿起擴音器對小小的 PUX 喊「照這樣測！」，PUX 乖乖照做。誰喊出指令（shots）誰說了算，就是 call the shots。",
+   "ex": "In our family, my grandmother still calls the shots at every holiday dinner.",
+   "exZh": "在我們家，每次過節的晚餐都還是奶奶說了算。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"任天堂拿著擴音器指揮小小的 PUX 照著做，標示 call the shots\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"80\" cy=\"82\" r=\"18\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"100\" x2=\"80\" y2=\"150\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"150\" x2=\"62\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"150\" x2=\"98\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"114\" x2=\"112\" y2=\"92\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M112 92 l26 -14 l0 30 z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1226-w\"><path d=\"M146 80 q10 13 0 26\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1226-w2\"><path d=\"M160 72 q16 21 0 42\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"80\" y=\"56\" text-anchor=\"middle\" class=\"svgl\" font-size=\"13\">Nintendo 70%</text><g class=\"d1226-bob\"><rect x=\"224\" y=\"118\" width=\"64\" height=\"50\" rx=\"6\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"244\" cy=\"136\" r=\"3\" fill=\"var(--ink)\"/><circle cx=\"268\" cy=\"136\" r=\"3\" fill=\"var(--ink)\"/><path d=\"M246 150 q10 8 20 0\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"256\" y=\"112\" text-anchor=\"middle\" class=\"svgl\" font-size=\"13\">PUX</text></g><text x=\"14\" y=\"22\" class=\"hand\">call the shots</text></svg>"
+  },
+  {
+   "term": "tuck-in",
+   "ipa": "/ˈtʌk ɪn/",
+   "pos": "noun · business",
+   "zh": "併入大公司的小型收購",
+   "def": "a small acquisition of a company that is folded into the buyer's existing business",
+   "mn": "任天堂的大手把小小的 PUX 塞進被子、蓋好蓋緊（tuck in）。小公司被收進大公司懷裡，就是 tuck-in 收購。",
+   "ex": "The bank described the purchase of the tiny payments startup as a tuck-in that would not change its strategy.",
+   "exZh": "銀行形容收購那家小型支付新創只是併入式的小收購，不會改變公司策略。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"任天堂的大手把小小的 PUX 蓋好被子，標示 tuck-in\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"70\" y=\"120\" width=\"190\" height=\"40\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"70\" y=\"104\" width=\"22\" height=\"56\" rx=\"4\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"96\" y=\"106\" width=\"52\" height=\"30\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"156\" y=\"104\" width=\"48\" height=\"34\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"180\" y=\"126\" text-anchor=\"middle\" class=\"svgl\" font-size=\"14\">PUX</text><g class=\"d1226-blk\"><rect x=\"150\" y=\"118\" width=\"116\" height=\"38\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"118\" x2=\"170\" y2=\"156\" stroke=\"var(--line)\" stroke-width=\"2\"/><line x1=\"200\" y1=\"118\" x2=\"200\" y2=\"156\" stroke=\"var(--line)\" stroke-width=\"2\"/></g><g class=\"d1226-hand\"><circle cx=\"276\" cy=\"70\" r=\"18\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"276\" y=\"75\" text-anchor=\"middle\" class=\"svgl\" font-size=\"14\">N</text><line x1=\"262\" y1=\"82\" x2=\"240\" y2=\"116\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"14\" y=\"22\" class=\"hand\">tuck-in</text></svg>"
+  }
+ ],
+ "css": ".d1226-w,.d1226-w2,.d1226-bob,.d1226-blk,.d1226-hand{transform-box:fill-box}\n.d1226-w{transform-origin:left center;animation:d1226-a 1.6s ease-out infinite}\n.d1226-w2{transform-origin:left center;animation:d1226-a 1.6s ease-out .4s infinite}\n.d1226-bob{transform-origin:center bottom;animation:d1226-b 1.6s ease-in-out infinite}\n.d1226-blk{transform-origin:right center;animation:d1226-c 3.6s ease-in-out infinite}\n.d1226-hand{transform-origin:center;animation:d1226-d 3.6s ease-in-out infinite}\n@keyframes d1226-a{0%{transform:scale(.6);opacity:0}30%{opacity:1}100%{transform:scale(1.15);opacity:0}}\n@keyframes d1226-b{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}\n@keyframes d1226-c{0%,100%{transform:translateX(34px)}50%{transform:translateX(0)}}\n@keyframes d1226-d{0%,100%{transform:translate(18px,0)}50%{transform:translate(-8px,6px)}}\n@media (prefers-reduced-motion:reduce){.d1226-w,.d1226-w2,.d1226-bob,.d1226-blk,.d1226-hand{animation:none}.d1226-w,.d1226-w2{opacity:1}}",
+ "quiz": [
+  {
+   "q": "After the merger, the new director will ___ on every major hiring decision.",
+   "opts": [
+    "hold the fort",
+    "pull strings",
+    "call the shots"
+   ],
+   "a": 2,
+   "why": "call the shots 是做決定、說了算。hold the fort 是暫時代為看管，pull strings 是暗中運用人脈影響。"
+  },
+  {
+   "q": "The retailer's purchase of a small local bakery was a ___ that barely moved its stock price.",
+   "opts": [
+    "tuck-in",
+    "spin-off",
+    "write-off"
+   ],
+   "a": 0,
+   "why": "tuck-in 是併入現有業務的小型收購。spin-off 是把部門分拆出去，write-off 是把損失註銷。"
+  }
+ ]
+}
