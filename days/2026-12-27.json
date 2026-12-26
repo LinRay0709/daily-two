@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-27",
+ "topic": "醫療與生技新創",
+ "title": "Quantivly raises $7.5M to iron out the kinks in MRI queues",
+ "hook": "一條打了好幾個結的長水管，裡面塞滿了排隊的人。",
+ "bridge": "掃描室的天花板和機器之間，空出一大片沒人用的空間。",
+ "src": {
+  "name": "Inforcapital",
+  "url": "https://inforcapital.com/news/quantivly-raises-75-million-series-a-to-unlock-unused-medical-imaging-capacity/"
+ },
+ "p": [
+  "Quantivly, a U.S. company that uses AI to study how hospital imaging departments run, raised $7.5 million in a Series A round led by Health Enterprise Partners, Inforcapital reported on Dec. 22. Its platform reads scheduling and workflow data to find bottlenecks, and the company hopes to {0} in busy radiology departments.",
+  "The article says the software could shorten patient wait times without major spending on new scanners. In other words, it aims to find spare {1} in the machines hospitals already own. The article presents these benefits as the company's own claims and cites no independent data."
+ ],
+ "inText": [
+  "iron out the kinks",
+  "headroom"
+ ],
+ "words": [
+  {
+   "term": "iron out the kinks",
+   "ipa": "/ˈaɪərn aʊt ðə kɪŋks/",
+   "pos": "idiom · informal · business",
+   "zh": "解決小毛病、把問題排除",
+   "def": "to fix the small problems in a plan, system or product so it works smoothly",
+   "mn": "Quantivly 的 AI 像一支熨斗，把醫院掃描排隊那條打結的水管一個結一個結燙平，病人就流得順了。把結（kinks）燙平，就是 iron out the kinks。",
+   "ex": "The airline spent a month ironing out the kinks in its new check-in app before the full launch.",
+   "exZh": "航空公司在正式推出前，花了一個月排除新登機報到 App 的小毛病。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一支熨斗把打結的水管燙平，水管上標著等待的病人，標示 iron out the kinks\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M20 140 L90 140 q14 0 14 -14 q0 -14 14 -14 q14 0 14 14 q0 14 14 14 L300 140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M20 152 L300 152\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2\"/><g class=\"d1227-kink\"><circle cx=\"118\" cy=\"126\" r=\"10\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1227-iron\"><path d=\"M196 70 L270 70 q18 0 18 18 L288 98 L196 98 z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M212 70 q0 -22 22 -22 q22 0 22 22\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"214\" cy=\"84\" r=\"3\" fill=\"var(--ink)\"/></g><text x=\"160\" y=\"26\" text-anchor=\"middle\" class=\"svgl\" font-size=\"13\">scan queue</text><text x=\"14\" y=\"182\" class=\"hand\">iron out the kinks</text></svg>"
+  },
+  {
+   "term": "headroom",
+   "ipa": "/ˈhɛdrum/",
+   "pos": "noun · business",
+   "zh": "剩餘空間、可用餘裕",
+   "def": "spare room or capacity that is still available before a limit is reached",
+   "mn": "掃描室裡，機器和天花板之間空出一大塊，像人頭頂上的空間。Quantivly 就是要找出這塊沒被用掉的空檔。頭（head）上方的空間，就是 headroom。",
+   "ex": "After the price cut, the company still has plenty of headroom in its budget to hire two engineers.",
+   "exZh": "降價之後，公司預算仍有很大的餘裕可以再聘兩名工程師。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"掃描室裡機器上方留著一大片空白，標示 headroom\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"40\" y=\"30\" width=\"240\" height=\"138\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"40\" y=\"30\" width=\"240\" height=\"56\" fill=\"var(--hl)\" opacity=\".55\" stroke=\"none\"/><line x1=\"40\" y1=\"86\" x2=\"280\" y2=\"86\" stroke=\"var(--mute)\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><g class=\"d1227-up\"><line x1=\"160\" y1=\"38\" x2=\"160\" y2=\"80\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M150 50 L160 38 L170 50\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><circle cx=\"160\" cy=\"112\" r=\"16\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"120\" y=\"128\" width=\"80\" height=\"40\" rx=\"8\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"160\" y=\"152\" text-anchor=\"middle\" class=\"svgl\" font-size=\"13\">MRI</text><text x=\"14\" y=\"22\" class=\"hand\">headroom</text></svg>"
+  }
+ ],
+ "css": ".d1227-kink,.d1227-iron,.d1227-up{transform-box:fill-box}\n.d1227-kink{transform-origin:center;animation:d1227-a 3.6s ease-in-out infinite}\n.d1227-iron{transform-origin:center;animation:d1227-b 3.6s ease-in-out infinite}\n.d1227-up{transform-origin:center bottom;animation:d1227-c 3.2s ease-in-out infinite}\n@keyframes d1227-a{0%,25%{transform:translateY(0)}60%,100%{transform:translateY(14px)}}\n@keyframes d1227-b{0%{transform:translateX(0)}50%{transform:translateX(-90px)}100%{transform:translateX(0)}}\n@keyframes d1227-c{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}\n@media (prefers-reduced-motion:reduce){.d1227-kink,.d1227-iron,.d1227-up{animation:none}}",
+ "quiz": [
+  {
+   "q": "The team spent the weekend trying to ___ in the new payroll system before Monday's launch.",
+   "opts": [
+    "iron out the kinks",
+    "cut corners",
+    "bend the rules"
+   ],
+   "a": 0,
+   "why": "iron out the kinks 是解決小毛病。cut corners 是偷工減料，bend the rules 是對規則稍作變通。"
+  },
+  {
+   "q": "The data center has enough ___ to handle double the current traffic.",
+   "opts": [
+    "turnover",
+    "headroom",
+    "downtime"
+   ],
+   "a": 1,
+   "why": "headroom 是尚未用盡的餘裕。turnover 是營業額或人員流動，downtime 是停機時間。"
+  }
+ ]
+}
