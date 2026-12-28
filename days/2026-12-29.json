@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-29",
+ "topic": "醫療與生技新創",
+ "title": "Nyra Medical raises $77M to beef up a single heart valve leaflet",
+ "hook": "一片瘦弱的心臟瓣膜瓣葉，漏得關不緊，旁邊卻只有一塊牛排。",
+ "bridge": "整扇門板只掛在一個小鉸鏈上，開關好壞全看它。",
+ "src": {
+  "name": "MedTech Dive",
+  "url": "https://www.medtechdive.com/news/nyra-medical-raises-77m-to-develop-mitral-valve-repair-device/886278/"
+ },
+ "p": [
+  "Nyra Medical, a startup working on functional mitral regurgitation, closed a $77 million Series B round in December, MedTech Dive reported. Norwest and Arboretum Ventures co-led it, and existing investors including Medtronic took part. The company says its investigational Carlen system is designed to {0} one leaflet of the mitral valve by adding length and thickness, instead of joining two leaflets as Abbott's MitraClip and Edwards Lifesciences' Pascal do.",
+  "Carlen is being tested in the ENHANCE early feasibility study, which is enrolling patients in the U.S. and Brazil. First-in-human data from 15 patients, published in June, gave early support that it can reduce regurgitation safely. Whether the single-leaflet approach catches on will {1} on results from larger trials."
+ ],
+ "inText": [
+  "beef up",
+  "hinge"
+ ],
+ "words": [
+  {
+   "term": "beef up",
+   "ipa": "/biːf ʌp/",
+   "pos": "phrasal verb · informal · business",
+   "zh": "加強、充實（使更強更厚實）",
+   "def": "to make something stronger, bigger or more substantial",
+   "mn": "一片瘦弱的瓣葉太薄關不緊，旁邊 Nyra 直接把一大塊牛排貼上去，讓它又厚又長。牛肉加上去變壯，就是 beef up。",
+   "ex": "The bank plans to beef up security after the data breach.",
+   "exZh": "銀行計畫在資料外洩後加強資安。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一塊厚牛排壓上瘦弱的瓣膜，讓它變厚變強，標示 beef up\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M60 150 Q70 70 150 60\" fill=\"none\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/><path d=\"M260 150 Q250 70 170 60\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/><path d=\"M250 150 Q240 72 170 66 L172 80 Q226 88 236 150 Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" class=\"d1229-thin\"/><g class=\"d1229-steak\"><path d=\"M184 104 Q176 84 202 80 Q236 76 240 98 Q244 122 214 126 Q190 128 184 104 Z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"212\" cy=\"102\" r=\"7\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2\"/></g><text x=\"14\" y=\"184\" class=\"hand\">beef up</text><text x=\"306\" y=\"184\" text-anchor=\"end\" class=\"svgl\" font-size=\"12\">1 leaflet</text></svg>"
+  },
+  {
+   "term": "hinge",
+   "ipa": "/hɪndʒ/",
+   "pos": "verb · everyday · business",
+   "zh": "取決於（hinge on）",
+   "def": "to depend entirely on one key factor or event",
+   "mn": "想像瓣葉像一扇門板，只靠一個小鉸鏈掛著，Carlen 能不能推廣，全看這個鉸鏈：大型試驗結果。門整扇靠鉸鏈，就是 hinge on。",
+   "ex": "The whole deal hinges on whether the regulator signs off.",
+   "exZh": "整筆交易取決於監管機關是否批准。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"瓣膜像門板掛在一個小鉸鏈上，整扇門的動作全看它，標示 hinge\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"60\" y=\"30\" width=\"20\" height=\"130\" rx=\"4\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1229-door\"><rect x=\"80\" y=\"40\" width=\"120\" height=\"110\" rx=\"4\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"184\" cy=\"96\" r=\"6\" fill=\"var(--ink)\"/></g><rect x=\"72\" y=\"72\" width=\"16\" height=\"44\" rx=\"4\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"260\" y=\"76\" text-anchor=\"middle\" class=\"svgl\" font-size=\"13\">hinges</text><text x=\"260\" y=\"94\" text-anchor=\"middle\" class=\"svgl\" font-size=\"13\">on this</text><path d=\"M226 104 L98 104\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"14\" y=\"184\" class=\"hand\">hinge on</text></svg>"
+  }
+ ],
+ "css": ".d1229-steak,.d1229-door{transform-box:fill-box}\n.d1229-steak{transform-origin:center;animation:d1229-a 3.4s ease-in-out infinite}\n.d1229-door{transform-origin:left center;animation:d1229-b 3.6s ease-in-out infinite}\n@keyframes d1229-a{0%,15%{transform:translate(40px,-20px);opacity:0}45%,85%{transform:translate(0,0);opacity:1}100%{transform:translate(0,0);opacity:0}}\n@keyframes d1229-b{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.35)}}\n@media (prefers-reduced-motion:reduce){.d1229-steak,.d1229-door{animation:none}}",
+ "quiz": [
+  {
+   "q": "After the outage, the company promised to ___ its servers before the holiday rush.",
+   "opts": [
+    "beef up",
+    "back out of",
+    "wind down"
+   ],
+   "a": 0,
+   "why": "beef up 是加強、充實。back out of 是退出，wind down 是逐步收掉。"
+  },
+  {
+   "q": "Our launch date will ___ on whether the supplier delivers on time.",
+   "opts": [
+    "hover",
+    "hinge",
+    "hang out"
+   ],
+   "a": 1,
+   "why": "hinge on 是取決於。hover 是盤旋，hang out 是閒晃，都不表示依賴。"
+  }
+ ]
+}
