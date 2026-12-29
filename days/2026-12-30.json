@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-30",
+ "topic": "科技與 AI",
+ "title": "Cohere and Aleph Alpha tie the knot to build a sovereign AI rival",
+ "hook": "一家多倫多、一家柏林的 AI 公司，各拉著一條繩子，朝對方走去。",
+ "bridge": "結打好之後，新公司像一艘船，得把錨牢牢放進兩片土地。",
+ "src": {
+  "name": "The Canadian Press (Global News)",
+  "url": "https://globalnews.ca/news/12205113/cohere-merger-german-ai-company/"
+ },
+ "p": [
+  "Cohere, a Toronto-based company that builds AI systems for businesses, has completed its merger with Germany's Aleph Alpha, The Canadian Press reported on December 23. Both firms were founded in 2019, and the deal was announced in April. After the required regulatory approvals came through, the two companies {0}, and the combined company will keep the Cohere name. Financial terms were not disclosed.",
+  "The companies describe the deal as an effort to build an independent alternative to the global tech giants. The new Cohere will be {1} in Canada and Germany. Aleph Alpha's former co-CEO Ilhan Scheer becomes chief operating officer, and co-founder Samuel Weinbach becomes chief research officer. Aleph Alpha counts Deutsche Bank, Bosch and SAP among its clients."
+ ],
+ "inText": [
+  "tied the knot",
+  "anchored"
+ ],
+ "words": [
+  {
+   "term": "tie the knot",
+   "ipa": "/taɪ ðə nɑt/",
+   "pos": "idiom · informal · everyday",
+   "zh": "結婚；（兩家公司）正式結合",
+   "def": "to get married, or informally, to formally join two companies",
+   "mn": "Cohere 和 Aleph Alpha 各抓住一條繩子，在多倫多與柏林之間拉近，最後打成一個結。繩結打緊不分開，就是 tie the knot。",
+   "ex": "The two rival bakeries finally tied the knot last spring.",
+   "exZh": "那兩家競爭的麵包店去年春天終於合併了。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"兩條繩子從加拿大與德國兩端拉來，打成一個結，標示 tied the knot\"><line x1=\"10\" y1=\"168\" x2=\"310\" y2=\"168\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"40\" cy=\"70\" r=\"24\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"40\" y=\"75\" text-anchor=\"middle\" class=\"svgl\" font-size=\"14\">CA</text><circle cx=\"280\" cy=\"70\" r=\"24\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"280\" y=\"75\" text-anchor=\"middle\" class=\"svgl\" font-size=\"14\">DE</text><g class=\"d1230-l\"><path d=\"M64 74 Q110 110 150 92\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1230-r\"><path d=\"M256 74 Q210 110 170 92\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><g class=\"d1230-k\"><circle cx=\"160\" cy=\"92\" r=\"16\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M150 92 Q160 78 170 92 Q160 106 150 92\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2\"/></g><path d=\"M160 108 L160 150\" stroke=\"var(--mute)\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"14\" y=\"184\" class=\"hand\">tied the knot</text></svg>"
+  },
+  {
+   "term": "anchor",
+   "ipa": "/ˈæŋkɚ/",
+   "pos": "verb · business",
+   "zh": "紮根於、以…為根基",
+   "def": "to firmly base something in a place or an idea",
+   "mn": "新 Cohere 像一艘大船，船錨一邊沉入加拿大、一邊沉入德國的海床。錨沉下去船就固定，就是 anchor 在某處。",
+   "ex": "The brand is anchored in a long tradition of craftsmanship.",
+   "exZh": "這個品牌根植於悠久的工藝傳統。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一艘船的錨沉入水中，固定在加拿大與德國的海床上，標示 anchored\"><path d=\"M0 100 Q40 90 80 100 T160 100 T240 100 T320 100 L320 190 L0 190 Z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1230-boat\"><path d=\"M100 86 L220 86 L204 112 L116 112 Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"86\" x2=\"160\" y2=\"30\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M160 32 L206 44 L160 56 Z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"160\" y=\"104\" text-anchor=\"middle\" class=\"svgl\" font-size=\"11\">COHERE</text></g><g class=\"d1230-anc\"><line x1=\"160\" y1=\"112\" x2=\"160\" y2=\"150\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M140 140 Q160 168 180 140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"154\" r=\"0\" fill=\"var(--ink)\"/></g><text x=\"70\" y=\"180\" text-anchor=\"middle\" class=\"svgl\" font-size=\"12\">Canada</text><text x=\"250\" y=\"180\" text-anchor=\"middle\" class=\"svgl\" font-size=\"12\">Germany</text><text x=\"14\" y=\"20\" class=\"hand\">anchored</text></svg>"
+  }
+ ],
+ "css": ".d1230-l,.d1230-r,.d1230-k,.d1230-boat,.d1230-anc{transform-box:fill-box}\n.d1230-l{animation:d1230-a 3.4s ease-in-out infinite}\n.d1230-r{animation:d1230-b 3.4s ease-in-out infinite}\n.d1230-k{transform-origin:center;animation:d1230-c 3.4s ease-in-out infinite}\n.d1230-boat{transform-origin:center;animation:d1230-d 3.6s ease-in-out infinite}\n.d1230-anc{transform-origin:top center;animation:d1230-e 3.6s ease-in-out infinite}\n@keyframes d1230-a{0%,100%{transform:translateX(-24px)}50%{transform:translateX(0)}}\n@keyframes d1230-b{0%,100%{transform:translateX(24px)}50%{transform:translateX(0)}}\n@keyframes d1230-c{0%,35%{transform:scale(.4);opacity:0}60%,90%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}\n@keyframes d1230-d{0%,100%{transform:translateY(-3px)}50%{transform:translateY(3px)}}\n@keyframes d1230-e{0%,100%{transform:translateY(-3px)}50%{transform:translateY(3px)}}\n@media (prefers-reduced-motion:reduce){.d1230-l,.d1230-r,.d1230-k,.d1230-boat,.d1230-anc{animation:none}}",
+ "quiz": [
+  {
+   "q": "After years of rivalry, the two chip makers finally ___ last week.",
+   "opts": [
+    "tied the knot",
+    "broke the ice",
+    "burned out"
+   ],
+   "a": 0,
+   "why": "tie the knot 是結婚或正式結合。break the ice 是打破僵局，burn out 是耗盡。"
+  },
+  {
+   "q": "The firm's culture is firmly ___ in customer service.",
+   "opts": [
+    "floated",
+    "anchored",
+    "drifted"
+   ],
+   "a": 1,
+   "why": "anchored in 是根植於。float 是漂浮，drift 是漂移，都表示沒有固定。"
+  }
+ ]
+}
