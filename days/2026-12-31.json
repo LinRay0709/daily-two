@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-31",
+ "topic": "醫療與生技新創",
+ "title": "Amgen already has skin in the game at siRNA startup Soufflé",
+ "hook": "一家老牌藥廠把一大疊籌碼推到桌中央，連自己的手臂也押了上去。",
+ "bridge": "合作這塊大派要切開分享，但有一片被先切走留給自己。",
+ "src": {
+  "name": "pharmaphorum",
+  "url": "https://pharmaphorum.com/news/amgen-mixes-71bn-rd-alliance-souffle"
+ },
+ "p": [
+  "Soufflé Therapeutics, a Watertown, Massachusetts startup set up by Moderna co-founder Robert Langer and his daughter Susan Langer, signed a deal with Amgen on December 21, pharmaphorum reported. Amgen will pay $500 million upfront and plans an equity investment of at least $150 million and up to $200 million. Amgen already {0}: it provided seed financing and joined Soufflé's first two funding rounds.",
+  "The partners will develop siRNA medicines that reach cells outside the liver, using Soufflé's REMEDY platform. The deal could be worth up to $7.1 billion, including $6.35 billion in milestone payments. Cardiac and skeletal muscle are a {1}, because Soufflé is pursuing those in-house."
+ ],
+ "inText": [
+  "had skin in the game",
+  "carve-out"
+ ],
+ "words": [
+  {
+   "term": "have skin in the game",
+   "ipa": "/hæv skɪn ɪn ðə ɡeɪm/",
+   "pos": "idiom · informal · business",
+   "zh": "親身投入、切身利害相關",
+   "def": "to have your own money or reputation at risk in something",
+   "mn": "Amgen 在賭桌上把 5 億美元推進中央，還把自己的一塊皮貼在籌碼上。連皮都押進去了，就是 skin in the game。",
+   "ex": "The founders put their savings in, so they truly have skin in the game.",
+   "exZh": "創辦人把積蓄都投進去了，所以他們是真的親身投入。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"Amgen 把一疊錢推進賭桌中央，手臂上貼著一塊代表皮膚的貼布，標示 skin in the game\"><rect x=\"10\" y=\"130\" width=\"300\" height=\"46\" rx=\"10\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><ellipse cx=\"190\" cy=\"140\" rx=\"70\" ry=\"14\" fill=\"var(--card)\" stroke=\"var(--mute)\" stroke-width=\"2\"/><text x=\"190\" y=\"144\" text-anchor=\"middle\" class=\"svgl\" font-size=\"11\">POT</text><circle cx=\"60\" cy=\"52\" r=\"22\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"36\" y=\"76\" width=\"48\" height=\"54\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"60\" y=\"108\" text-anchor=\"middle\" class=\"svgl\" font-size=\"10\">AMGEN</text><g class=\"d1231-c\"><rect x=\"104\" y=\"88\" width=\"34\" height=\"9\" rx=\"3\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"104\" y=\"98\" width=\"34\" height=\"9\" rx=\"3\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"104\" y=\"108\" width=\"34\" height=\"9\" rx=\"3\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"121\" y=\"80\" text-anchor=\"middle\" class=\"svgl\" font-size=\"11\">$500M</text></g><line x1=\"84\" y1=\"98\" x2=\"104\" y2=\"104\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><g class=\"d1231-s\"><rect x=\"84\" y=\"86\" width=\"14\" height=\"10\" rx=\"3\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2\"/></g><text x=\"150\" y=\"30\" class=\"hand\">skin in the game</text></svg>"
+  },
+  {
+   "term": "carve-out",
+   "ipa": "/ˈkɑrv aʊt/",
+   "pos": "noun · business",
+   "zh": "例外、被劃出的部分",
+   "def": "a part deliberately set aside or excluded from a larger deal or rule",
+   "mn": "Amgen 和 Soufflé 分一個 siRNA 大派，Soufflé 先拿刀把心臟那一片切走留給自己。被切出去留下的那片，就是 carve-out。",
+   "ex": "The new law has a carve-out for very small businesses.",
+   "exZh": "新法律對非常小的企業有例外規定。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一個派被切走一塊，標示心臟與骨骼肌不在合作範圍，是 carve-out\"><circle cx=\"130\" cy=\"100\" r=\"62\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M130 100 L130 38 A62 62 0 0 1 192 100 Z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/><text x=\"82\" y=\"106\" text-anchor=\"middle\" class=\"svgl\" font-size=\"12\">siRNA</text><g class=\"d1231-sl\"><path d=\"M130 100 L130 38 A62 62 0 0 1 192 100 Z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"158\" y=\"76\" text-anchor=\"middle\" class=\"svgl\" font-size=\"10\">HEART</text></g><g class=\"d1231-k\"><line x1=\"236\" y1=\"50\" x2=\"236\" y2=\"92\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"230\" y=\"92\" width=\"12\" height=\"28\" rx=\"3\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"14\" y=\"180\" class=\"hand\">carve-out</text></svg>"
+  }
+ ],
+ "css": ".d1231-c,.d1231-s,.d1231-sl,.d1231-k{transform-box:fill-box}\n.d1231-c{transform-origin:center;animation:d1231-a 3.4s ease-in-out infinite}\n.d1231-s{transform-origin:center;animation:d1231-b 3.4s ease-in-out infinite}\n.d1231-sl{transform-origin:left bottom;animation:d1231-d 3.6s ease-in-out infinite}\n.d1231-k{transform-origin:center;animation:d1231-e 3.6s ease-in-out infinite}\n@keyframes d1231-a{0%,15%{transform:translateX(-14px)}60%,100%{transform:translateX(26px)}}\n@keyframes d1231-b{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}\n@keyframes d1231-d{0%,20%{transform:translate(0,0)}60%,100%{transform:translate(26px,-18px)}}\n@keyframes d1231-e{0%,100%{transform:translateY(-4px)}50%{transform:translateY(6px)}}\n@media (prefers-reduced-motion:reduce){.d1231-c,.d1231-s,.d1231-sl,.d1231-k{animation:none}.d1231-sl{transform:translate(26px,-18px)}}",
+ "quiz": [
+  {
+   "q": "Founders who invested their own savings clearly have ___.",
+   "opts": [
+    "skin in the game",
+    "a chip on their shoulder",
+    "cold feet"
+   ],
+   "a": 0,
+   "why": "skin in the game 是親身投入風險。a chip on one's shoulder 是心懷怨氣，cold feet 是臨陣退縮。"
+  },
+  {
+   "q": "The tax bill has a ___ for farmers, so they are exempt.",
+   "opts": [
+    "spin-off",
+    "carve-out",
+    "write-off"
+   ],
+   "a": 1,
+   "why": "carve-out 是從整體中劃出的例外。spin-off 是分拆出的公司或衍生作品，write-off 是註銷損失。"
+  }
+ ]
+}
