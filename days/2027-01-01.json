@@ -1,0 +1,66 @@
+{
+ "date": "2027-01-01",
+ "topic": "科技與 AI",
+ "title": "Anything pulls the plug on its AI app builder",
+ "hook": "一個 AI 新創的產品，被人一把拔掉了電源插頭。",
+ "bridge": "夕陽慢慢沉下去，另一款 AI 產品也快要下線了。",
+ "src": {
+  "name": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+ },
+ "p": [
+  "TechCrunch published a running list of AI projects and startups that didn't make it. One entry is Anything, which raised $11 million at a $100 million valuation about a year ago. In December it decided to {0} on its AI app builder, and the app and its Skydive agent platform go offline on January 4, 2027.",
+  "Big names appear too. Google discontinued Opal, its vibe-coding app, on November 17, while the note-taking app Mem says it will close on January 15. TechCrunch also cites a 2025 S&P report finding that 42% of companies abandon most of their AI initiatives before production. Google chose to {1} Opal rather than keep it alive."
+ ],
+ "inText": [
+  "pull the plug",
+  "sunset"
+ ],
+ "words": [
+  {
+   "term": "pull the plug",
+   "ipa": "/pʊl ðə plʌɡ/",
+   "pos": "idiom · informal · business",
+   "zh": "終止、喊停（計畫或服務）",
+   "def": "to stop a project, service or funding, often suddenly",
+   "mn": "Anything 的 AI 應用程式像一台還亮著的機器，老闆走過去一把拔掉插頭，螢幕立刻黑掉。拔掉插頭，就是喊停。",
+   "ex": "The board pulled the plug on the project after costs doubled.",
+   "exZh": "成本翻倍後，董事會終止了這項計畫。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一隻手把 AI 應用程式螢幕的電源插頭拔出插座，螢幕變暗，標示 pull the plug\"><rect x=\"150\" y=\"30\" width=\"150\" height=\"100\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"162\" y=\"42\" width=\"126\" height=\"68\" rx=\"4\" fill=\"var(--bento)\" stroke=\"var(--mute)\" stroke-width=\"2\"/><g class=\"d0101-on\"><circle cx=\"190\" cy=\"68\" r=\"9\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><line x1=\"208\" y1=\"64\" x2=\"272\" y2=\"64\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"208\" y1=\"78\" x2=\"256\" y2=\"78\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"225\" y=\"98\" text-anchor=\"middle\" class=\"svgl\" font-size=\"11\">AI APP BUILDER</text><rect x=\"214\" y=\"130\" width=\"22\" height=\"12\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"20\" y=\"150\" width=\"70\" height=\"22\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"86\" y=\"154\" width=\"14\" height=\"5\" fill=\"var(--ink)\"/><rect x=\"86\" y=\"164\" width=\"14\" height=\"5\" fill=\"var(--ink)\"/><g class=\"d0101-pl\"><rect x=\"112\" y=\"152\" width=\"34\" height=\"18\" rx=\"5\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"146\" y1=\"161\" x2=\"214\" y2=\"161\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"112\" y1=\"156\" x2=\"102\" y2=\"156\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"112\" y1=\"166\" x2=\"102\" y2=\"166\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><path d=\"M160 130 L160 150\" stroke=\"var(--line)\" stroke-width=\"2\"/><text x=\"14\" y=\"30\" class=\"hand\">pull the plug</text></svg>"
+  },
+  {
+   "term": "sunset",
+   "ipa": "/ˈsʌnˌsɛt/",
+   "pos": "verb · business · tech",
+   "zh": "逐步淘汰、停止服務",
+   "def": "to officially retire a product or service after a planned end date",
+   "mn": "Skydive 像一顆夕陽，1 月 4 日那天慢慢沉到地平線下，服務跟著熄燈。夕陽落下，就是產品下線。",
+   "ex": "The company will sunset its old app next spring.",
+   "exZh": "這家公司明年春天將讓舊應用程式下線。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"太陽沉到地平線下，山丘上的應用程式視窗標示 Jan 4 下線，代表 sunset 停止服務\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"190\" fill=\"none\"/><g class=\"d0101-sun\"><circle cx=\"220\" cy=\"70\" r=\"30\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><path d=\"M0 140 Q80 110 160 130 T320 125 L320 190 L0 190 Z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><rect x=\"40\" y=\"96\" width=\"76\" height=\"46\" rx=\"6\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"108\" x2=\"116\" y2=\"108\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"78\" y=\"130\" text-anchor=\"middle\" class=\"svgl\" font-size=\"11\">JAN 4</text><line x1=\"0\" y1=\"150\" x2=\"320\" y2=\"150\" stroke=\"var(--line)\" stroke-width=\"2\"/><text x=\"14\" y=\"30\" class=\"hand\">sunset</text></svg>"
+  }
+ ],
+ "css": ".d0101-pl,.d0101-sun,.d0101-on{transform-box:fill-box}\n.d0101-pl{transform-origin:right center;animation:d0101-a 3.4s ease-in-out infinite}\n.d0101-on{transform-origin:center;animation:d0101-b 3.4s ease-in-out infinite}\n.d0101-sun{transform-origin:center;animation:d0101-c 3.8s ease-in-out infinite}\n@keyframes d0101-a{0%,20%{transform:translateX(0)}60%,100%{transform:translateX(-34px)}}\n@keyframes d0101-b{0%,20%{opacity:1}60%,100%{opacity:.1}}\n@keyframes d0101-c{0%,15%{transform:translateY(-10px)}70%,100%{transform:translateY(62px)}}\n@media (prefers-reduced-motion:reduce){.d0101-pl,.d0101-sun,.d0101-on{animation:none}.d0101-pl{transform:translateX(-34px)}.d0101-on{opacity:.3}.d0101-sun{transform:translateY(40px)}}",
+ "quiz": [
+  {
+   "q": "After two weak quarters, the CEO decided to ___ on the experiment.",
+   "opts": [
+    "tip the scales",
+    "pull the plug",
+    "spill the beans"
+   ],
+   "a": 1,
+   "why": "pull the plug 是喊停。tip the scales 是改變局勢，spill the beans 是洩漏祕密。"
+  },
+  {
+   "q": "The team will ___ the old dashboard once everyone moves to the new one.",
+   "opts": [
+    "bookmark",
+    "outsource",
+    "sunset"
+   ],
+   "a": 2,
+   "why": "sunset 是讓產品下線。bookmark 是加書籤，outsource 是外包。"
+  }
+ ]
+}
