@@ -1,0 +1,66 @@
+{
+ "date": "2027-01-02",
+ "topic": "醫療與生技新創",
+ "title": "NeuraNova gets over the hump with FDA-cleared brain helmet",
+ "hook": "一家新創的腦部監測頭盔，剛通過了 FDA 這道關卡。",
+ "bridge": "關卡過了，背後似乎吹起一陣順風。",
+ "src": {
+  "name": "Dealroom",
+  "url": "https://dealroom.co/news/178540-neuranova-raises-3-6m-after-fda-clears-its-brain-monitoring-helmet/"
+ },
+ "p": [
+  "NeuraNova, a Los Angeles medical technology company, announced that it raised $3.6 million in a convertible note, 20% above its $3 million target. Its flagship STEDI is an automated, portable helmet that measures cranial fluid distribution asymmetry. For a young device maker, FDA 510(k) clearance for STEDI is a chance to {0}.",
+  "NeuraNova says it will use a larger priced equity round to speed up two other devices: FLASH, a handheld triage tool, and PinPoint, a bedside neuronavigation platform. Co-founder Shane Shahrestani said the company is moving from a technology story to a commercial growth story. Leaders plan to meet investors at the J.P. Morgan Healthcare Conference in January 2027, and they hope the clearance is a {1}."
+ ],
+ "inText": [
+  "get over the hump",
+  "tailwind"
+ ],
+ "words": [
+  {
+   "term": "get over the hump",
+   "ipa": "/ɡɛt ˈoʊvɚ ðə hʌmp/",
+   "pos": "idiom · informal · business",
+   "zh": "度過最困難的階段",
+   "def": "to get past the hardest part of a difficult task or period",
+   "mn": "NeuraNova 的 STEDI 頭盔坐在小推車上，吃力地爬上一座寫著 FDA 的土坡，翻過去後一路平坦。翻過土坡，就是熬過最難的一關。",
+   "ex": "Sales were slow until the holiday season helped us get over the hump.",
+   "exZh": "銷售一直很慢，直到假期旺季幫我們度過了難關。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"一台載著 STEDI 頭盔的小推車正爬過標示 FDA 的土坡，坡後是平路，代表 get over the hump\"><path d=\"M0 150 L90 150 Q150 150 170 100 Q190 150 250 150 L320 150 L320 190 L0 190 Z\" fill=\"var(--bento)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"170\" y=\"128\" text-anchor=\"middle\" class=\"svgl\" font-size=\"12\">FDA</text><g class=\"d0102-cart\"><rect x=\"30\" y=\"118\" width=\"54\" height=\"16\" rx=\"4\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"42\" cy=\"140\" r=\"7\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"72\" cy=\"140\" r=\"7\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M40 118 Q57 84 74 118 Z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><text x=\"14\" y=\"30\" class=\"hand\">get over the hump</text><text x=\"14\" y=\"50\" class=\"svgl\" font-size=\"11\">STEDI $3.6M</text></svg>"
+  },
+  {
+   "term": "tailwind",
+   "ipa": "/ˈteɪlˌwɪnd/",
+   "pos": "noun · business",
+   "zh": "順風、有利的推力",
+   "def": "a favorable force or trend that helps something move ahead faster",
+   "mn": "通過 FDA 的頭盔推車插著小旗，背後忽然吹來一陣順風，把它推向投資人的大門。背後吹來的風，就是助力。",
+   "ex": "Falling interest rates gave the housing market a strong tailwind.",
+   "exZh": "利率下降為房市帶來強大的助力。",
+   "ill": "<svg viewBox=\"0 0 320 190\" class=\"ill\" role=\"img\" aria-label=\"背後吹來的順風推著載有頭盔和小旗的推車前進，代表 tailwind\"><line x1=\"0\" y1=\"150\" x2=\"320\" y2=\"150\" stroke=\"var(--line)\" stroke-width=\"2\"/><g class=\"d0102-w\"><line x1=\"10\" y1=\"80\" x2=\"90\" y2=\"80\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/><line x1=\"0\" y1=\"105\" x2=\"70\" y2=\"105\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/><line x1=\"20\" y1=\"128\" x2=\"80\" y2=\"128\" stroke=\"var(--mute)\" stroke-width=\"2.5\"/></g><g class=\"d0102-c\"><rect x=\"120\" y=\"118\" width=\"54\" height=\"16\" rx=\"4\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"132\" cy=\"140\" r=\"7\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><circle cx=\"162\" cy=\"140\" r=\"7\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M130 118 Q147 84 164 118 Z\" fill=\"var(--hl)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><line x1=\"147\" y1=\"90\" x2=\"147\" y2=\"62\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><path d=\"M147 62 L181 72 L147 82 Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/></g><rect x=\"260\" y=\"92\" width=\"44\" height=\"58\" rx=\"5\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"2.5\"/><text x=\"282\" y=\"126\" text-anchor=\"middle\" class=\"svgl\" font-size=\"10\">VC</text><text x=\"14\" y=\"30\" class=\"hand\">tailwind</text></svg>"
+  }
+ ],
+ "css": ".d0102-cart,.d0102-w,.d0102-c{transform-box:fill-box}\n.d0102-cart{transform-origin:center;animation:d0102-a 3.6s ease-in-out infinite}\n.d0102-w{animation:d0102-b 3s linear infinite}\n.d0102-c{transform-origin:center;animation:d0102-c 3s ease-in-out infinite}\n@keyframes d0102-a{0%{transform:translate(0,0)}35%{transform:translate(90px,-28px)}60%{transform:translate(150px,-8px)}100%{transform:translate(200px,0)}}\n@keyframes d0102-b{0%{transform:translateX(-30px);opacity:0}30%{opacity:1}100%{transform:translateX(50px);opacity:0}}\n@keyframes d0102-c{0%{transform:translateX(0)}100%{transform:translateX(60px)}}\n@media (prefers-reduced-motion:reduce){.d0102-cart,.d0102-w,.d0102-c{animation:none}.d0102-cart{transform:translate(200px,0)}}",
+ "quiz": [
+  {
+   "q": "The startup finally ___ after its first big customer signed.",
+   "opts": [
+    "got over the hump",
+    "bit the bullet",
+    "dropped the ball"
+   ],
+   "a": 0,
+   "why": "get over the hump 是度過最難的階段。bit the bullet 是硬著頭皮去做，dropped the ball 是搞砸、失誤。"
+  },
+  {
+   "q": "Falling oil prices are a ___ for airlines this year.",
+   "opts": [
+    "headwind",
+    "bottleneck",
+    "tailwind"
+   ],
+   "a": 2,
+   "why": "tailwind 是順風、助力。headwind 是逆風、阻力，bottleneck 是流程中的瓶頸。"
+  }
+ ]
+}
